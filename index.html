@@ -86,6 +86,37 @@
     }
     p.section-sub { color: var(--muted); margin-bottom: 24px; font-size: 0.95rem; }
 
+
+    /* LANGUAGE TOGGLE */
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card);
+    }
+    .lang-btn {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .lang-btn.active {
+      background: var(--gold);
+      color: #0c0c0e;
+    }
+
     /* 2. SERVIS */
     .card {
       background: var(--card);
@@ -174,21 +205,30 @@
 
     <!-- 2. MIRACLE AURA (SERVIS) -->
     <section id="servis">
-      <h2 class="section-title">Miracle Aura — Urut Jari Kaki & Badan</h2>
-      <p class="section-sub">Rawatan tradisional refleksologi kaki dan seluruh badan oleh Ahmad Safuan Azrizal (DIAMOND · 20 Tahun Pengalaman).</p>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="ma-title">Miracle Aura — Urut Jari Kaki &amp; Badan</h2>
+          <p class="section-sub" id="ma-sub">Rawatan tradisional refleksologi kaki dan seluruh badan oleh Ahmad Safuan Azrizal (DIAMOND · 20 Tahun Pengalaman).</p>
+        </div>
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" class="lang-btn active" data-lang="ms" onclick="setMiracleLang('ms')">BM</button>
+          <button type="button" class="lang-btn" data-lang="en" onclick="setMiracleLang('en')">EN</button>
+        </div>
+      </div>
+
       <div class="card">
-        <p><strong>Kaedah Rawatan:</strong> Fokus membuka urat tersumbat melalui titik jari kaki dan badan bagi melancarkan peredaran darah serta menyokong pemulihan tenaga semula jadi.</p>
-        <ul class="benefits">
-          <li>Melegakan lenguh badan, sakit pinggang & ketegangan otot</li>
+        <p id="ma-method"><strong>Kaedah Rawatan:</strong> Fokus membuka urat tersumbat melalui titik jari kaki dan badan bagi melancarkan peredaran darah serta menyokong pemulihan tenaga semula jadi.</p>
+        <ul class="benefits" id="ma-benefits">
+          <li>Melegakan lenguh badan, sakit pinggang &amp; ketegangan otot</li>
           <li>Membantu mengurangkan kebas kaki dan tangan</li>
           <li>Menyokong kualiti tidur yang lebih lena dan badan terasa ringan</li>
-          <li>Sesuai untuk penduduk tempatan & pelancong di Langkawi</li>
+          <li>Sesuai untuk penduduk tempatan &amp; pelancong di Langkawi</li>
         </ul>
-        <div class="price-box">
+        <div class="price-box" id="ma-price">
           <strong>Sesi Pantas (10 minit):</strong> RM10 / USD 10 (untuk pelancong)<br>
-          <strong>Sesi Penuh (30 / 60 / 90 minit):</strong> Hubungi WhatsApp untuk jadual & kadar semasa.
+          <strong>Sesi Penuh (30 / 60 / 90 minit):</strong> Hubungi WhatsApp untuk jadual &amp; kadar semasa.
         </div>
-        <a class="btn btn-wa" href="https://wa.me/60174847353?text=Salam%20Dato%27%20Keramat%2C%20saya%20nak%20tempah%20sesi%20Miracle%20Aura%20di%20Langkawi" target="_blank" rel="noopener">Semak Slot di WhatsApp</a>
+        <a class="btn btn-wa" id="ma-wa-btn" href="https://wa.me/60174847353?text=Salam%20Dato%27%20Keramat%2C%20saya%20nak%20tempah%20sesi%20Miracle%20Aura%20di%20Langkawi" target="_blank" rel="noopener">Semak Slot di WhatsApp</a>
       </div>
     </section>
 
