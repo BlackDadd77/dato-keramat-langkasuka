@@ -86,37 +86,6 @@
     }
     p.section-sub { color: var(--muted); margin-bottom: 24px; font-size: 0.95rem; }
 
-
-    /* LANGUAGE TOGGLE */
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .lang-toggle {
-      display: inline-flex;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-      background: var(--card);
-    }
-    .lang-btn {
-      background: transparent;
-      color: var(--muted);
-      border: none;
-      padding: 6px 12px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.2s, color 0.2s;
-    }
-    .lang-btn.active {
-      background: var(--gold);
-      color: #0c0c0e;
-    }
-
     /* 2. SERVIS */
     .card {
       background: var(--card);
@@ -205,30 +174,21 @@
 
     <!-- 2. MIRACLE AURA (SERVIS) -->
     <section id="servis">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title" id="ma-title">Miracle Aura — Urut Jari Kaki &amp; Badan</h2>
-          <p class="section-sub" id="ma-sub">Rawatan tradisional refleksologi kaki dan seluruh badan oleh Ahmad Safuan Azrizal (DIAMOND · 20 Tahun Pengalaman).</p>
-        </div>
-        <div class="lang-toggle" role="group" aria-label="Language toggle">
-          <button type="button" class="lang-btn active" data-lang="ms" onclick="setMiracleLang('ms')">BM</button>
-          <button type="button" class="lang-btn" data-lang="en" onclick="setMiracleLang('en')">EN</button>
-        </div>
-      </div>
-
+      <h2 class="section-title">Miracle Aura — Urut Jari Kaki & Badan</h2>
+      <p class="section-sub">Rawatan tradisional refleksologi kaki dan seluruh badan oleh Ahmad Safuan Azrizal (DIAMOND · 20 Tahun Pengalaman).</p>
       <div class="card">
-        <p id="ma-method"><strong>Kaedah Rawatan:</strong> Fokus membuka urat tersumbat melalui titik jari kaki dan badan bagi melancarkan peredaran darah serta menyokong pemulihan tenaga semula jadi.</p>
-        <ul class="benefits" id="ma-benefits">
-          <li>Melegakan lenguh badan, sakit pinggang &amp; ketegangan otot</li>
+        <p><strong>Kaedah Rawatan:</strong> Fokus membuka urat tersumbat melalui titik jari kaki dan badan bagi melancarkan peredaran darah serta menyokong pemulihan tenaga semula jadi.</p>
+        <ul class="benefits">
+          <li>Melegakan lenguh badan, sakit pinggang & ketegangan otot</li>
           <li>Membantu mengurangkan kebas kaki dan tangan</li>
           <li>Menyokong kualiti tidur yang lebih lena dan badan terasa ringan</li>
-          <li>Sesuai untuk penduduk tempatan &amp; pelancong di Langkawi</li>
+          <li>Sesuai untuk penduduk tempatan & pelancong di Langkawi</li>
         </ul>
-        <div class="price-box" id="ma-price">
+        <div class="price-box">
           <strong>Sesi Pantas (10 minit):</strong> RM10 / USD 10 (untuk pelancong)<br>
-          <strong>Sesi Penuh (30 / 60 / 90 minit):</strong> Hubungi WhatsApp untuk jadual &amp; kadar semasa.
+          <strong>Sesi Penuh (30 / 60 / 90 minit):</strong> Hubungi WhatsApp untuk jadual & kadar semasa.
         </div>
-        <a class="btn btn-wa" id="ma-wa-btn" href="https://wa.me/60174847353?text=Salam%20Dato%27%20Keramat%2C%20saya%20nak%20tempah%20sesi%20Miracle%20Aura%20di%20Langkawi" target="_blank" rel="noopener">Semak Slot di WhatsApp</a>
+        <a class="btn btn-wa" href="https://wa.me/60174847353?text=Salam%20Dato%27%20Keramat%2C%20saya%20nak%20tempah%20sesi%20Miracle%20Aura%20di%20Langkawi" target="_blank" rel="noopener">Semak Slot di WhatsApp</a>
       </div>
     </section>
 
@@ -300,278 +260,6 @@
       <p style="margin-top: 10px;">© 2026 Dato' Keramat — Langkasuka</p>
     </div>
   </footer>
-
-<script>
-    const miracleAuraCopy = {
-      ms: {
-        dir: "ltr",
-        title: "Miracle Aura — Urut Jari Kaki & Badan",
-        sub: "Rawatan tradisional refleksologi kaki dan seluruh badan oleh Ahmad Safuan Azrizal (DIAMOND · 20 Tahun Pengalaman).",
-        method: "<strong>Kaedah Rawatan:</strong> Fokus membuka urat tersumbat melalui titik jari kaki dan badan bagi melancarkan peredaran darah serta menyokong pemulihan tenaga semula jadi.",
-        benefits: [
-          "Melegakan lenguh badan, sakit pinggang & ketegangan otot",
-          "Membantu mengurangkan kebas kaki dan tangan",
-          "Menyokong kualiti tidur yang lebih lena dan badan terasa ringan",
-          "Sesuai untuk penduduk tempatan & pelancong di Langkawi"
-        ],
-        price: "<strong>Sesi Pantas (10 minit):</strong> RM10 / USD 10 (pelancong antarabangsa)<br><strong>Sesi Penuh (30 / 60 / 90 minit):</strong> Hubungi WhatsApp untuk jadual & kadar semasa.",
-        waText: "Semak Slot di WhatsApp",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("Salam Dato' Keramat, saya nak tempah sesi Miracle Aura di Langkawi.")
-      },
-      en: {
-        dir: "ltr",
-        title: "Miracle Aura — Toe, Foot & Full Body Reflexology",
-        sub: "Traditional foot and full body reflexology treatment by Ahmad Safuan Azrizal (DIAMOND · 20 Years Experience).",
-        method: "<strong>Treatment Method:</strong> Focused finger massage targeting blocked nerves through toe and body pressure points to improve blood circulation and restore natural energy.",
-        benefits: [
-          "Relieves body aches, lower back pain & muscle tension",
-          "Helps reduce numbness in hands and feet",
-          "Supports deeper, more restful sleep and a lighter feeling",
-          "Ideal for both locals & international travelers in Langkawi"
-        ],
-        price: "<strong>Quick Session (10 mins):</strong> USD 10 / RM10 (local rate)<br><strong>Full Session (30 / 60 / 90 mins):</strong> Message on WhatsApp for schedule & current rates.",
-        waText: "Book on WhatsApp",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("Hello Dato' Keramat, I would like to book a Miracle Aura reflexology session in Langkawi.")
-      },
-      th: {
-        dir: "ltr",
-        title: "Miracle Aura — นวดนิ้วเท้า ฝ่าเท้า และทั่วร่างกาย",
-        sub: "การนวดกดจุดและรีเฟล็กซ์แบบดั้งเดิม โดย Ahmad Safuan Azrizal (DIAMOND · ประสบการณ์ 20 ปี)",
-        method: "<strong>วิธีการรักษา:</strong> นวดกดจุดเน้นบริเวณนิ้วเท้าและร่างกายเพื่อคลายเส้นที่ตึงและอุดตัน ช่วยกระตุ้นการไหลเวียนโลหิตและฟื้นฟูพลังงานตามธรรมชาติ",
-        benefits: [
-          "บรรเทาอาการปวดเมื่อยตามตัว ปวดหลังส่วนล่าง และกล้ามเนื้อตึง",
-          "ช่วยลดอาการชาตามมือและเท้า",
-          "ช่วยให้หลับสบายขึ้นและรู้สึกเบาสบายตัว",
-          "เหมาะสำหรับทั้งคนท้องถิ่นและนักท่องเที่ยวในลังกาวี"
-        ],
-        price: "<strong>รอบสั้น (10 นาที):</strong> USD 10 / RM10<br><strong>รอบเต็ม (30 / 60 / 90 นาที):</strong> ติดต่อทาง WhatsApp เพื่อตรวจสอบตารางเวลาและราคา",
-        waText: "จองผ่าน WhatsApp",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("สวัสดี Dato' Keramat ฉันต้องการจองคิวนวด Miracle Aura ที่ลังกาวี")
-      },
-      id: {
-        dir: "ltr",
-        title: "Miracle Aura — Pijat Jari Kaki & Seluruh Tubuh",
-        sub: "Perawatan refleksologi tradisional kaki dan tubuh oleh Ahmad Safuan Azrizal (DIAMOND · 20 Tahun Pengalaman).",
-        method: "<strong>Metode Perawatan:</strong> Pijat titik saraf pada jari kaki dan tubuh untuk membuka sumbatan, melancarkan peredaran darah, dan memulihkan energi alami.",
-        benefits: [
-          "Meredakan pegal linu, sakit pinggang & ketegangan otot",
-          "Membantu mengurangi kesemutan pada kaki dan tangan",
-          "Mendukung tidur lebih nyenyak dan tubuh terasa ringan",
-          "Cocok untuk warga lokal & wisatawan di Langkawi"
-        ],
-        price: "<strong>Sesi Singkat (10 menit):</strong> RM10 / USD 10<br><strong>Sesi Penuh (30 / 60 / 90 menit):</strong> Hubungi WhatsApp untuk jadwal & tarif terbaru.",
-        waText: "Pesan via WhatsApp",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("Halo Dato' Keramat, saya ingin memesan sesi refleksologi Miracle Aura di Langkawi.")
-      },
-      ar: {
-        dir: "rtl",
-        title: "ميراكل أورا — تدليك أصابع القدم والجسم بالكامل",
-        sub: "علاج تقليدي بالريفلكسولوجي للقدمين والجسم بالكامل بإشراف أحمد صفوان أزريزال (خبرة 20 عاماً).",
-        method: "<strong>طريقة العلاج:</strong> تدليك مركز بالأصابع لفتح الأعصاب المسدودة عبر نقاط الضغط في أصابع القدم والجسم لتحسين الدورة الدموية واستعادة الطاقة الطبيعية.",
-        benefits: [
-          "تخفيف آلام الجسم وأسفل الظهر وتوتر العضلات",
-          "المساعدة في تقليل تنميل اليدين والقدمين",
-          "تحسين جودة النوم والشعور بخفة الجسم",
-          "مناسب للسكان المحليين والسياح الدوليين في لنكاوي"
-        ],
-        price: "<strong>جلسة سريعة (10 دقائق):</strong> 10 دولار أمريكي / 10 رينغيت ماليزي<br><strong>جلسة كاملة (30 / 60 / 90 دقيقة):</strong> تواصل عبر واتساب لمعرفة المواعيد والأسعار.",
-        waText: "احجز عبر واتساب",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("مرحباً داتو كرامات، أرغب في حجز جلسة تدليك Miracle Aura في لنكاوي.")
-      },
-      zh: {
-        dir: "ltr",
-        title: "Miracle Aura — 脚趾、足部与全身反射疗法",
-        sub: "由 Ahmad Safuan Azrizal 主理的传统足部与全身经络理疗（DIAMOND · 20年经验）。",
-        method: "<strong>理疗方式：</strong>通过精准按压脚趾与全身穴位疏通阻塞经络，促进血液循环，帮助恢复身体自然能量。",
-        benefits: [
-          "缓解身体酸痛、腰背疼痛与肌肉紧张",
-          "帮助减轻手脚麻木感",
-          "改善睡眠质量，让身体感觉更轻松",
-          "适合兰卡威本地居民与国际游客"
-        ],
-        price: "<strong>快速体验（10分钟）：</strong>USD 10 / RM10（本地价）<br><strong>完整疗程（30 / 60 / 90分钟）：</strong>请通过 WhatsApp 咨询预约与价格。",
-        waText: "通过 WhatsApp 预约",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("您好 Dato' Keramat，我想预约兰卡威的 Miracle Aura 反射疗法体验。")
-      },
-      ja: {
-        dir: "ltr",
-        title: "Miracle Aura — 足指・足裏・全身リフレクソロジー",
-        sub: "Ahmad Safuan Azrizal による伝統的なリフレクソロジー施術（DIAMOND・経験20年）。",
-        method: "<strong>施術方法：</strong>足指や全身のツボを丁寧に刺激して滞りを整え、血行を促進し自然なエネルギーの回復をサポートします。",
-        benefits: [
-          "体の疲れ・腰痛・筋肉の緊張を緩和",
-          "手足のしびれ感を和らげるサポート",
-          "深い眠りと軽やかな体調づくりをサポート",
-          "ランカウイ在住の方にも海外旅行者にも最適"
-        ],
-        price: "<strong>クイック体験（10分）：</strong>USD 10 / RM10（現地料金）<br><strong>フルセッション（30 / 60 / 90分）：</strong>空き状況と料金は WhatsApp でお問い合わせください。",
-        waText: "WhatsApp で予約する",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("こんにちは Dato' Keramat。ランカウイで Miracle Aura の施術を予約したいです。")
-      },
-      ko: {
-        dir: "ltr",
-        title: "Miracle Aura — 발가락·발·전신 반사요법",
-        sub: "Ahmad Safuan Azrizal의 전통 발 및 전신 리플렉솔로지 관리 (DIAMOND · 20년 경력).",
-        method: "<strong>시술 방법:</strong> 발가락과 전신 혈자리를 집중 지압해 뭉친 신경을 풀어주고 혈액 순환과 자연 에너지 회복을 돕습니다.",
-        benefits: [
-          "몸의 피로, 허리 통증 및 근육 긴장 완화",
-          "손발 저림 완화 도움",
-          "숙면과 가벼운 컨디션 유지 지원",
-          "랑카위 현지인과 해외 여행객 모두에게 적합"
-        ],
-        price: "<strong>간편 세션 (10분):</strong> USD 10 / RM10<br><strong>풀 세션 (30 / 60 / 90분):</strong> 일정 및 요금은 WhatsApp으로 문의하세요.",
-        waText: "WhatsApp으로 예약",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("안녕하세요 Dato' Keramat님, 랑카위에서 Miracle Aura 시술을 예약하고 싶습니다.")
-      },
-      hi: {
-        dir: "ltr",
-        title: "Miracle Aura — पैर की उंगलियों, पैरों और पूरे शरीर की रिफ्लेक्सोलॉजी",
-        sub: "Ahmad Safuan Azrizal द्वारा पारंपरिक फुट और फुल बॉडी रिफ्लेक्सोलॉजी उपचार (DIAMOND · 20 वर्षों का अनुभव)।",
-        method: "<strong>उपचार विधि:</strong> पैर की उंगलियों और शरीर के प्रेशर पॉइंट्स पर केंद्रित मालिश से रक्त संचार बेहतर होता है और प्राकृतिक ऊर्जा लौटती है।",
-        benefits: [
-          "शरीर दर्द, कमर दर्द और मांसपेशियों के तनाव से राहत",
-          "हाथ-पैरों के सुन्नपन को कम करने में सहायक",
-          "गहरी नींद और हल्केपन में सुधार",
-          "लंगकावी में स्थानीय लोगों और पर्यटकों के लिए उपयुक्त"
-        ],
-        price: "<strong>त्वरित सत्र (10 मिनट):</strong> USD 10 / RM10<br><strong>पूर्ण सत्र (30 / 60 / 90 मिनट):</strong> समय और शुल्क के लिए WhatsApp पर संपर्क करें।",
-        waText: "WhatsApp पर बुक करें",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("नमस्ते Dato' Keramat, मैं लंगकावी में Miracle Aura रिफ्लेक्सोलॉजी सेशन बुक करना चाहता/चाहती हूँ।")
-      },
-      ta: {
-        dir: "ltr",
-        title: "Miracle Aura — கால் விரல், பாதம் & முழு உடல் ரிஃப்ளெக்சாலஜி",
-        sub: "Ahmad Safuan Azrizal அவர்களின் பாரம்பரிய பாதம் மற்றும் முழு உடல் சிகிச்சை (DIAMOND · 20 ஆண்டு அனுபவம்).",
-        method: "<strong>சிகிச்சை முறை:</strong> கால் விரல் மற்றும் உடல் அழுத்தப் புள்ளிகளில் மசாஜ் செய்து இரத்த ஓட்டத்தை மேம்படுத்தி இயற்கை ஆற்றலை மீட்டெடுக்கிறது.",
-        benefits: [
-          "உடல் வலி, இடுப்பு வலி மற்றும் தசை இறுக்கத்தைக் குறைக்கும்",
-          "கை கால் மரத்துப்போதலைக் குறைக்க உதவும்",
-          "நல்ல தூக்கம் மற்றும் இலகுவான உடல் உணர்வைத் தரும்",
-          "லங்காவியில் உள்ள உள்ளூர் மக்கள் மற்றும் சுற்றுலாப் பயணிகளுக்கு ஏற்றது"
-        ],
-        price: "<strong>விரைவு அமர்வு (10 நிமிடம்):</strong> USD 10 / RM10<br><strong>முழு அமர்வு (30 / 60 / 90 நிமிடம்):</strong> நேரம் மற்றும் கட்டணத்திற்கு WhatsApp-இல் தொடர்பு கொள்ளவும்.",
-        waText: "WhatsApp-இல் முன்பதிவு",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("வணக்கம் Dato' Keramat, லங்காவியில் Miracle Aura சிகிச்சைக்கு முன்பதிவு செய்ய விரும்புகிறேன்.")
-      },
-      fr: {
-        dir: "ltr",
-        title: "Miracle Aura — Réflexologie des Orteils, Pieds & Corps",
-        sub: "Soin traditionnel de réflexologie plantaire et corporelle par Ahmad Safuan Azrizal (DIAMOND · 20 ans d'expérience).",
-        method: "<strong>Méthode :</strong> Massage ciblé par pression digitale sur les points des orteils et du corps pour relancer la circulation sanguine et restaurer l'énergie naturelle.",
-        benefits: [
-          "Soulage les courbatures, douleurs lombaires et tensions musculaires",
-          "Aide à réduire l'engourdissement des mains et des pieds",
-          "Favorise un sommeil plus profond et une sensation de légèreté",
-          "Idéal pour les locaux et les voyageurs internationaux à Langkawi"
-        ],
-        price: "<strong>Séance rapide (10 min) :</strong> 10 USD / 10 RM (tarif local)<br><strong>Séance complète (30 / 60 / 90 min) :</strong> Contactez-nous sur WhatsApp pour les disponibilités et tarifs.",
-        waText: "Réserver sur WhatsApp",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("Bonjour Dato' Keramat, je souhaite réserver une séance de réflexologie Miracle Aura à Langkawi.")
-      },
-      de: {
-        dir: "ltr",
-        title: "Miracle Aura — Zehen-, Fuß- & Ganzkörper-Reflexzonenmassage",
-        sub: "Traditionelle Reflexzonenbehandlung von Ahmad Safuan Azrizal (DIAMOND · 20 Jahre Erfahrung).",
-        method: "<strong>Methode:</strong> Gezielte Fingermassage der Druckpunkte an Zehen und Körper zur Förderung der Durchblutung und natürlichen Regeneration.",
-        benefits: [
-          "Lindert Gliederschmerzen, Rückenschmerzen & Muskelverspannungen",
-          "Hilft Taubheitsgefühle in Händen und Füßen zu reduzieren",
-          "Fördert erholsamen Schlaf und ein leichtes Körpergefühl",
-          "Ideal für Einheimische & internationale Reisende auf Langkawi"
-        ],
-        price: "<strong>Kurzsitzung (10 Min.):</strong> USD 10 / RM10<br><strong>Volle Sitzung (30 / 60 / 90 Min.):</strong> Termine & Preise per WhatsApp anfragen.",
-        waText: "Per WhatsApp buchen",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("Hallo Dato' Keramat, ich möchte eine Miracle Aura Reflexzonenmassage auf Langkawi buchen.")
-      },
-      es: {
-        dir: "ltr",
-        title: "Miracle Aura — Reflexología de Dedos, Pies y Cuerpo Completo",
-        sub: "Tratamiento tradicional por Ahmad Safuan Azrizal (DIAMOND · 20 años de experiencia).",
-        method: "<strong>Método:</strong> Masaje focalizado en puntos de presión de los pies y el cuerpo para mejorar la circulación y restaurar la energía natural.",
-        benefits: [
-          "Alivia dolores corporales, lumbares y tensión muscular",
-          "Ayuda a reducir el entumecimiento en manos y pies",
-          "Favorece un sueño más profundo y sensación de ligereza",
-          "Ideal para locales y viajeros internacionales en Langkawi"
-        ],
-        price: "<strong>Sesión rápida (10 min):</strong> USD 10 / RM10<br><strong>Sesión completa (30 / 60 / 90 min):</strong> Consulta horarios y tarifas por WhatsApp.",
-        waText: "Reservar por WhatsApp",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("Hola Dato' Keramat, me gustaría reservar una sesión de reflexología Miracle Aura en Langkawi.")
-      },
-      ru: {
-        dir: "ltr",
-        title: "Miracle Aura — Рефлексология пальцев ног, стоп и тела",
-        sub: "Традиционный массаж от Ahmad Safuan Azrizal (DIAMOND · 20 лет опыта).",
-        method: "<strong>Метод:</strong> Точечный массаж пальцев ног и тела для улучшения кровообращения и восстановления естественной энергии.",
-        benefits: [
-          "Снимает боли в теле, пояснице и мышечное напряжение",
-          "Помогает уменьшить онемение рук и ног",
-          "Способствует глубокому сну и ощущению лёгкости",
-          "Подходит как для местных жителей, так и для туристов на Лангкави"
-        ],
-        price: "<strong>Экспресс-сеанс (10 мин):</strong> USD 10 / RM10<br><strong>Полный сеанс (30 / 60 / 90 мин):</strong> Уточняйте расписание и цены в WhatsApp.",
-        waText: "Записаться в WhatsApp",
-        waHref: "https://wa.me/60174847353?text=" + encodeURIComponent("Здравствуйте, Dato' Keramat! Хочу записаться на сеанс Miracle Aura на Лангкави.")
-      }
-    };
-
-    function setMiracleLang(lang) {
-      const c = miracleAuraCopy[lang] || miracleAuraCopy.ms;
-      const card = document.getElementById("ma-card");
-      if (card) card.setAttribute("dir", c.dir);
-      document.getElementById("ma-title").textContent = c.title;
-      document.getElementById("ma-sub").textContent = c.sub;
-      document.getElementById("ma-method").innerHTML = c.method;
-      document.getElementById("ma-benefits").innerHTML = c.benefits.map(b => "<li>" + b + "</li>").join("");
-      document.getElementById("ma-price").innerHTML = c.price;
-      const waBtn = document.getElementById("ma-wa-btn");
-      waBtn.textContent = c.waText;
-      waBtn.href = c.waHref;
-      const sel = document.getElementById("ma-lang-select");
-      if (sel && sel.value !== lang) sel.value = lang;
-    }
-
-    (function initGlobalLang() {
-      const nav = (navigator.language || "ms").toLowerCase();
-      let detected = "en";
-      if (nav.startsWith("ms")) detected = "ms";
-      else if (nav.startsWith("th")) detected = "th";
-      else if (nav.startsWith("id")) detected = "id";
-      else if (nav.startsWith("ar")) detected = "ar";
-      else if (nav.startsWith("zh")) detected = "zh";
-      else if (nav.startsWith("ja")) detected = "ja";
-      else if (nav.startsWith("ko")) detected = "ko";
-      else if (nav.startsWith("hi")) detected = "hi";
-      else if (nav.startsWith("ta")) detected = "ta";
-      else if (nav.startsWith("fr")) detected = "fr";
-      else if (nav.startsWith("de")) detected = "de";
-      else if (nav.startsWith("es")) detected = "es";
-      else if (nav.startsWith("ru")) detected = "ru";
-      setMiracleLang(detected);
-    })();
-  </script>
-
-<!-- PROJEK 2 - Harga + Booking + WhatsApp - Miracle Aura -->
-<section class="container" style="padding:40px 20px">
-<h2 style="color:var(--gold-soft);text-align:center;margin-bottom:20px">Harga Rawatan - Miracle Aura</h2>
-<div style="display:grid;gap:12px">
-<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Urut Langkasuka</b><br><span style="color:var(--muted)">Urut tradisional warisan - 60 minit</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
-<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Finger Massage / Refleksologi</b><br><span style="color:var(--muted)">Titik saraf tangan & kaki</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
-<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Rawatan Aura / Mandi Bunga</b><br><span style="color:var(--muted)">Pembersihan aura & semangat</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
-</div>
-<h2 style="color:var(--gold-soft);text-align:center;margin:36px 0 16px">Booking - Miracle Aura</h2>
-<form onsubmit="return hantarWA(event)" style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;display:grid;gap:12px">
-<input id="bk-nama" placeholder="Nama tuan/puan" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
-<input id="bk-tel" placeholder="Nombor telefon" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
-<input id="bk-tarikh" type="date" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
-<select id="bk-rawatan" style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff"><option>Urut Langkasuka</option><option>Finger Massage / Refleksologi</option><option>Rawatan Aura / Mandi Bunga</option></select>
-<button style="padding:14px;border:0;border-radius:10px;background:var(--gold);color:#000;font-weight:700;font-size:1rem">Hantar Booking via WhatsApp</button>
-</form>
-</section>
-<a href="https://wa.me/60174847353?text=Salam%20Miracle%20Aura%20-%20Saya%20nak%20booking%20rawatan" target="_blank" class="wa-float" style="position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:999px;font-weight:700;text-decoration:none;z-index:999;box-shadow:0 8px 24px rgba(0,0,0,.4)">WhatsApp Tuan</a>
-<script>
-function hantarWA(e){e.preventDefault();var n=document.getElementById('bk-nama').value;var t=document.getElementById('bk-tel').value;var d=document.getElementById('bk-tarikh').value;var r=document.getElementById('bk-rawatan').value;var m="Salam Miracle Aura - Saya nak booking%0A%0ANama: "+encodeURIComponent(n)+"%0ATelefon: "+encodeURIComponent(t)+"%0ATarikh: "+encodeURIComponent(d)+"%0ARawatan: "+encodeURIComponent(r);window.open("https://wa.me/60174847353?text="+m,"_blank");return false;}
-</script>
 
 </body>
 </html>
