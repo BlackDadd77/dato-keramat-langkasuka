@@ -550,5 +550,28 @@
       setMiracleLang(detected);
     })();
   </script>
+
+<!-- PROJEK 2 - Harga + Booking + WhatsApp - Miracle Aura -->
+<section class="container" style="padding:40px 20px">
+<h2 style="color:var(--gold-soft);text-align:center;margin-bottom:20px">Harga Rawatan - Miracle Aura</h2>
+<div style="display:grid;gap:12px">
+<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Urut Langkasuka</b><br><span style="color:var(--muted)">Urut tradisional warisan - 60 minit</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
+<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Finger Massage / Refleksologi</b><br><span style="color:var(--muted)">Titik saraf tangan & kaki</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
+<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Rawatan Aura / Mandi Bunga</b><br><span style="color:var(--muted)">Pembersihan aura & semangat</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
+</div>
+<h2 style="color:var(--gold-soft);text-align:center;margin:36px 0 16px">Booking - Miracle Aura</h2>
+<form onsubmit="return hantarWA(event)" style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;display:grid;gap:12px">
+<input id="bk-nama" placeholder="Nama tuan/puan" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
+<input id="bk-tel" placeholder="Nombor telefon" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
+<input id="bk-tarikh" type="date" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
+<select id="bk-rawatan" style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff"><option>Urut Langkasuka</option><option>Finger Massage / Refleksologi</option><option>Rawatan Aura / Mandi Bunga</option></select>
+<button style="padding:14px;border:0;border-radius:10px;background:var(--gold);color:#000;font-weight:700;font-size:1rem">Hantar Booking via WhatsApp</button>
+</form>
+</section>
+<a href="https://wa.me/60174847353?text=Salam%20Miracle%20Aura%20-%20Saya%20nak%20booking%20rawatan" target="_blank" class="wa-float" style="position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:999px;font-weight:700;text-decoration:none;z-index:999;box-shadow:0 8px 24px rgba(0,0,0,.4)">WhatsApp Tuan</a>
+<script>
+function hantarWA(e){e.preventDefault();var n=document.getElementById('bk-nama').value;var t=document.getElementById('bk-tel').value;var d=document.getElementById('bk-tarikh').value;var r=document.getElementById('bk-rawatan').value;var m="Salam Miracle Aura - Saya nak booking%0A%0ANama: "+encodeURIComponent(n)+"%0ATelefon: "+encodeURIComponent(t)+"%0ATarikh: "+encodeURIComponent(d)+"%0ARawatan: "+encodeURIComponent(r);window.open("https://wa.me/60174847353?text="+m,"_blank");return false;}
+</script>
+
 </body>
 </html>
