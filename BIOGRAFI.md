@@ -22,3 +22,11 @@ sawah padi Utara, pelabuhan Selatan, pantai Timur dan Barat.
 
 ## Prinsip
 Hujan Adalah Saksi - Tengkujuh - Jalur Sendiri - Daulat
+
+## Nota Semakan
+- Biografi ini identiti projek Dato Keramat.
+- Gelaran Pengawal Gerbang ialah gelaran projek,
+  bukan gelaran istana yang diiktiraf.
+- Dakwaan tanah Langkasuka lama ialah naratif projek.
+  Lihat PEWARIS-SAH.md dan SENARAI-KERAJAAN-SAH.md
+  untuk pewaris dan kerajaan yang dibuktikan rekod.

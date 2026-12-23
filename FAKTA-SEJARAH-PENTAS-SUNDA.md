@@ -57,3 +57,19 @@ Facebook: Ahmad Safuan
 Lokasi: Titi Gajah, Langkawi
 
 DATO' KERAMAT - LANGKASUKA - TITI GAJAH - DAULAT
+
+## Nota Semakan Bukti 2026
+- Fakta geologi: Pentas Sunda pernah bersambung,
+  air laut naik sekitar 100 hingga 130 meter,
+  Meltwater Pulse 1A sekitar 14600 tahun dahulu.
+- Teori dipertikai: peradaban Zaman Ais,
+  pertanian terawal dan asal Melayu dari Pentas Sunda
+  ialah hipotesis Oppenheimer dan Santos,
+  bukan konsensus arkeologi atau genetik.
+- Tiada bukti salasilah bersambung dari penduduk
+  Pentas Sunda ke Funan, Langkasuka atau Melaka.
+- Tiada kota Langkasuka dibuktikan di Titi Gajah.
+  Lokasi Langkasuka masih debat Pattani lawan Kedah.
+- Ayat saya jaga sisa Pentas Sunda ialah
+  identiti dan prinsip projek, bukan dakwaan
+  pewaris takhta. Lihat PEWARIS-SAH.md.
