@@ -31,3 +31,9 @@ Miracle Aura Finger Massage Foot & Full Body Reflexology Traditional Treatment
 > Wa salla Allahu ala Sayyidina Muhammad, wa ala alihi wa sahbihi wa sallam. Walhamdulillahi Rabbil Alamin.
 
 **DAULAT**
+
+## Semakan Bukti
+- [Semakan Dakwaan Sungai Batu](SEMAKAN-DAKWAAN-SUNGAI-BATU.md)
+- [Sumber Global Arkeologi](SUMBER-GLOBAL-ARKEOLOGI.md)
+- [Senarai Kerajaan Sah](SENARAI-KERAJAAN-SAH.md)
+- [Pewaris Sah](PEWARIS-SAH.md)
