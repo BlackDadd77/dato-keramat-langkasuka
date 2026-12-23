@@ -4,7 +4,7 @@
 ## 1. Bukti Arkeologi Sungai Batu
 - Lembah Bujang mempunyai 97 tapak arkeologi, 54 telah digali.
 - USM dan Jabatan Warisan Negara mengusahakan
-  penyenaraian 【entity-UNESCO¦canonical_name=UNESCO】 untuk Ancient Kedah.
+  penyenaraian UNESCO untuk Ancient Kedah.
 - Bengkel peleburan Sungai Batu dikenal pasti daripada
   bijih besi, sanga, tuyere dan relau.
 - Tapak SB2A ialah satu daripada 97 busut di Sungai Batu.
