@@ -26,7 +26,7 @@ Repo: https://github.com/BlackDadd77/dato-keramat-langkasuka
 
 ## Pasukan
 Ahmad Safuan Azrizal Bin Shamsudin - Dato' Keramat
-Titi Gajah, Langkawi, Kedah
+Langgar, Alor Setar, Kedah Darul Aman
 WhatsApp: 017-4847353
 Emel: lailawanahar1980@gmail.com
 

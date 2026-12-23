@@ -11,9 +11,10 @@
 
 ## Biografi
 - Lahir: 15 Disember 1980 / 8 Safar 1401 Hijrah
-- Tempat: Titi Gajah, Langkawi, Kedah
+- Tempat Lahir: Langgar, Alor Setar, Kedah Darul Aman
 - Umur: 46 Tahun
-- Asal: Titi Gajah, kaki Gunung Jerai, tanah Langkasuka lama
+- Asal Kelahiran: Langgar, Alor Setar, Kedah Darul Aman
+- Identiti Projek: Titi Gajah, tanah Langkasuka lama dalam naratif saya
 
 ## Miracle Aura
 Miracle Aura Finger Massage Foot & Full Body Reflexology Traditional Treatment
@@ -25,7 +26,8 @@ Miracle Aura Finger Massage Foot & Full Body Reflexology Traditional Treatment
 - WhatsApp: 017-4847353
 - Emel: lailawanahar1980@gmail.com
 - Facebook: Ahmad Safuan
-- Lokasi: Titi Gajah, Langkawi
+- Lokasi Projek: Titi Gajah, Kedah
+- Asal Kelahiran: Langgar, Alor Setar, Kedah Darul Aman
 
 ## Doa Penutup
 > Wa salla Allahu ala Sayyidina Muhammad, wa ala alihi wa sahbihi wa sallam. Walhamdulillahi Rabbil Alamin.

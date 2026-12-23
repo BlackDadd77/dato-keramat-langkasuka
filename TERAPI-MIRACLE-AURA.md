@@ -22,4 +22,5 @@ Just $10 for 10 minutes. Sesi penuh - hubungi untuk butiran & booking.
 WhatsApp: 017-4847353
 Emel: lailawanahar1980@gmail.com
 Facebook: Ahmad Safuan
-Lokasi: Titi Gajah, Langkawi - rawatan bergerak Malaysia / Singapura
+Asal Kelahiran: Langgar, Alor Setar, Kedah Darul Aman
+Lokasi Projek: Titi Gajah, Kedah - rawatan bergerak Malaysia / Singapura
