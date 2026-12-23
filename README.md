@@ -20,7 +20,7 @@
 Miracle Aura Finger Massage Foot & Full Body Reflexology Traditional Treatment
 - Urut Jari Kaki Dan Badan - Rawatan Tradisional
 - 20 Tahun Pengalaman - DIAMOND - Internationally Recognized
-- Just $10 for 10 minutes - Sesi Pengenalan
+- Harga Perkhidmatan: RM80 sejam / USD30 per hour
 
 ## Hubungi
 - WhatsApp: 017-4847353

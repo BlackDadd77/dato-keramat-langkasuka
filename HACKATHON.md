@@ -11,7 +11,7 @@ Website + Repo Terbuka - Langkasuka, Pentas Sunda, Miracle Aura
 ## Solusi
 - Website hitam emas, 1 page, laju, boleh buka kat telefon.
 - Poster Peta Pentas Sunda - visual terus faham.
-- Miracle Aura - booking terus WhatsApp 017-4847353, harga jelas $10 / 10 minit.
+- Miracle Aura - booking terus WhatsApp 017-4847353, harga jelas RM80 sejam / USD30 per hour.
 - Semua fail terbuka - README, BIOGRAFI, FAKTA-SEJARAH, SKRIP VIDEO 90s & 3 minit.
 
 ## Demo
