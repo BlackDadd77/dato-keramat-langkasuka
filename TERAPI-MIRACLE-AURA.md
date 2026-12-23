@@ -4,6 +4,7 @@ Nama: MIRACLE AURA
 Penuh: Miracle Aura Finger Massage Foot & Full Body Reflexology Traditional Treatment
 Perawat: Ahmad Safuan Azrizal Bin Shamsudin - (ATP) Ahmad Safuan
 Pengiktirafan: DIAMOND - Internationally Recognized Certificates
+Sijil: Boleh ditunjuk atas permintaan
 Pengalaman: 20 Tahun
 
 ## Kaedah
