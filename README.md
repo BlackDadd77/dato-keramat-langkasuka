@@ -43,3 +43,4 @@ Miracle Aura Finger Massage Foot & Full Body Reflexology Traditional Treatment
 ## Poster
 - [Poster Jawi](POSTER-JAWI.md) - teks poster Jawi ayat selamat, harga RM80 sejam / USD30 per hour
 - Kawasan perkhidmatan: Malaysia - Singapura - Asia. Kos tambahan termasuk perjalanan dan penginapan, minimum 3 hari.
+- [Booking Asia](BOOKING-ASIA.md) - template WhatsApp, minimum 3 hari, kos perjalanan dan penginapan berasingan
