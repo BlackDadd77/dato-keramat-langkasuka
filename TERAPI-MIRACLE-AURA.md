@@ -8,13 +8,17 @@ Sijil: Boleh ditunjuk atas permintaan
 Pengalaman: 20 Tahun
 
 ## Kaedah
-- Urut Jari Kaki - buka urat tersumbat, lancarkan aliran darah
-- Refleksologi Badan Penuh - ikut turutan betul supaya sistem imun berfungsi lebih baik
+- Urut Jari Kaki - urutan tradisional untuk rasa lega dan rehat
+- Refleksologi Badan Penuh - urutan tradisional ikut turutan
 - Rawatan Tradisional Melayu + Alternatif
 
 ## Sesuai Untuk
-Badan letih, sakit urat, darah tak lancar, kaki kebas,
-sakit belakang / bahu / tengkuk, nak jaga imun badan.
+Badan letih, lenguh urat, sakit belakang / bahu / tengkuk,
+nak rasa lega dan rehat.
+
+Nota: Urutan tradisional ini bukan rawatan perubatan
+dan bukan ganti doktor. Kaki kebas, darah tidak lancar
+atau sakit berterusan perlu diperiksa doktor dahulu.
 
 ## Harga
 Just $10 for 10 minutes. Sesi penuh - hubungi untuk butiran & booking.
