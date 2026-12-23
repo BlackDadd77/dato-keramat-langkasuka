@@ -29,3 +29,8 @@ Emel: lailawanahar1980@gmail.com
 Facebook: Ahmad Safuan
 Asal Kelahiran: Langgar, Alor Setar, Kedah Darul Aman
 Lokasi Projek: Titi Gajah, Kedah - rawatan bergerak Malaysia / Singapura
+
+## Kawasan dan Kos Tambahan
+Kawasan perkhidmatan: Malaysia - Singapura - Asia.
+Kos tambahan termasuk perjalanan dan penginapan, minimum 3 hari.
+Harga perkhidmatan RM80 sejam / USD30 per hour tidak termasuk kos perjalanan dan penginapan.

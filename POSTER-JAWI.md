@@ -35,3 +35,5 @@ Nota: Teks Jawi di atas untuk poster. Sejarah Langkasuka dan Sungai Batu dirujuk
 - راوتن برݢرق اسيا
 - Kawasan perkhidmatan: Malaysia - Singapura - Asia
 - Booking ikut jadual. Kos perjalanan dibincang berasingan.
+- كوس تمبهن: ڤرجالنن دان ڤڠيناڤن
+- Kos tambahan termasuk perjalanan dan penginapan, minimum 3 hari.
