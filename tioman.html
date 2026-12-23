@@ -13,4 +13,26 @@
 <img src="poster.jpg" alt="Miracle Aura Poster">
 <p><a href="index.html">← Kembali ke Laman Utama</a></p>
 <p>#PulauTioman #Tioman #MiracleAura #Tengkujuh77</p>
-</div></body></html>
+</div>
+<div id="awang-ai" style="position:fixed;right:16px;bottom:16px;z-index:9999;font-family:system-ui">
+<button onclick="document.getElementById('ai-box').style.display=document.getElementById('ai-box').style.display=='block'?'none':'block'" style="background:#0b3d2e;color:#ffd700;border:2px solid #d4af37;border-radius:999px;padding:14px 18px;font-weight:700;cursor:pointer">🤖 AWANG HITAM AI</button>
+<div id="ai-box" style="display:none;width:320px;max-width:90vw;background:#07120e;color:#f5eeda;border:1px solid #d4af37;border-radius:16px;padding:14px;margin-bottom:10px">
+<b style="color:#d4af37">AWANG HITAM AI</b>
+<p style="font-size:14px">Assalamualaikum. Ana jaga Miracle Aura. Tanya harga, lokasi, atau booking.</p>
+<div id="ai-chat" style="height:180px;overflow:auto;background:#0b1f18;border-radius:10px;padding:10px;font-size:14px"></div>
+<input id="ai-in" placeholder="Tulis soalan... contoh: harga tioman" style="width:100%;padding:10px;margin-top:8px;border-radius:8px;border:1px solid #d4af37;background:#fff;color:#000" onkeydown="if(event.key=='Enter')aiSend()">
+<button onclick="aiSend()" style="width:100%;margin-top:8px;background:#25D366;color:#fff;border:0;padding:11px;border-radius:8px;font-weight:700">Hantar</button>
+</div></div>
+<script>
+function aiReply(q){q=q.toLowerCase();
+if(q.includes('tioman')||q.includes('lokasi')||q.includes('mana'))return 'STATUS SEMASA: Pulau Tioman & Kawasan Berhampiran. Depan Masjid Jamek Mukim Pulau Tioman. Miracle Aura RM80/jam. Detail: tioman.html';
+if(q.includes('harga')||q.includes('rm')||q.includes('berapa'))return 'Pulau Tioman: RM80/jam. Lain tempat: Langkasuka Massage $17/hour, Flower Bath $17, Finger Massage $7, Cupping $1.10/point.';
+if(q.includes('booking')||q.includes('book')||q.includes('tempah'))return 'Booking WhatsApp Admin: 017-484 7353. Tekan sini: https://wa.me/60174847353';
+if(q.includes('bekam')||q.includes('cupping'))return 'Bekam / Cupping $1.10/point. Di Tioman ikut pakej RM80/jam, tanya Admin untuk detail.';
+if(q.includes('bunga')||q.includes('flower')||q.includes('aura'))return 'Mandi Bunga / Flower Bath $17. Miracle Aura untuk naikkan aura & buang bisa.';
+if(q.includes('sabah')||q.includes('sarawak')||q.includes('semenanjung'))return 'Perkhidmatan merangkumi Semenanjung Tanah Melayu termasuk Sabah dan Sarawak. Sekarang ana di Pulau Tioman.';
+if(q.includes('assalam')||q.includes('hai')||q.includes('hello'))return 'Waalaikumussalam. Hujan Adalah Saksi. Nak tanya harga, lokasi Tioman, atau booking?';
+return 'Ana belum faham soalan tu. Terus WhatsApp Dato Keramat: https://wa.me/60174847353 - Admin jawab sendiri.'}
+function aiSend(){let i=document.getElementById('ai-in'),c=document.getElementById('ai-chat');if(!i.value)return;c.innerHTML+='<p><b>Anda:</b> '+i.value+'</p><p><b style="color:#d4af37">AWANG HITAM:</b> '+aiReply(i.value)+'</p>';i.value='';c.scrollTop=c.scrollHeight}
+</script>
+</body></html>
