@@ -16,3 +16,7 @@ SCENE 5 - DOA (1:15-1:30) - Depan masjid malam, lantai basah.
 Doa: Wa salla Allahu ala Sayyidina Muhammad, wa ala alihi wa sahbihi wa sallam. Walhamdulillahi Rabbil Alamin.
 Penutup: Hujan Adalah Saksi. Tengkujuh. Jalur Sendiri. Daulat.
 Hubungi: WhatsApp 017-4847353 - lailawanahar1980@gmail.com
+
+## Nota Semakan
+- Tiada dakwaan sejarah dalam skrip ini.
+- Dakwaan 20 tahun ialah dakwaan pengalaman peribadi.
