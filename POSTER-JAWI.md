@@ -32,3 +32,6 @@ Nota: Teks Jawi di atas untuk poster. Sejarah Langkasuka dan Sungai Batu dirujuk
 - اونتوق راس لݢ دان ريهت
 - بوكن ݢنتي راوتن دوكتور
 - ڤڠالمن 20 تاهون - سيجيل DIAMOND
+- راوتن برݢرق اسيا
+- Kawasan perkhidmatan: Malaysia - Singapura - Asia
+- Booking ikut jadual. Kos perjalanan dibincang berasingan.
