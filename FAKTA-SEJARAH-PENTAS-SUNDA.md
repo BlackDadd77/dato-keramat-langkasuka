@@ -54,7 +54,8 @@ Oppenheimer 1999, Santos 2011, Awang Sariyan, Kajian DNA USM, Quaternary Science
 WhatsApp: 017-4847353
 Emel: lailawanahar1980@gmail.com
 Facebook: Ahmad Safuan
-Lokasi: Titi Gajah, Langkawi
+Lokasi Projek: Titi Gajah, Kedah
+Asal Kelahiran: Langgar, Alor Setar, Kedah Darul Aman
 
 DATO' KERAMAT - LANGKASUKA - TITI GAJAH - DAULAT
 

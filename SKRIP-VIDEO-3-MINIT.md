@@ -3,7 +3,7 @@
 ## SCENE 1 - AWAN (0:00-0:25)
 Assalamualaikum. Saya Ahmad Safuan Azrizal Bin Shamsudin.
 Orang tengok awan hitam dia takut. Saya tengok awan hitam saya tenang.
-Sebab saya anak Titi Gajah, Kedah. Gunung Jerai saksi saya. Tanah lama Langkasuka dalam naratif saya.
+Sebab saya anak kelahiran Langgar, Alor Setar, Kedah Darul Aman. Gunung Jerai saksi saya. Tanah lama Langkasuka dalam naratif saya.
 Awan hitam ni bukan musuh saya. Awan hitam ni saksi saya.
 
 ## SCENE 2 - LANGKASUKA (0:25-0:50)
@@ -32,7 +32,7 @@ Just $10 for 10 minutes. Sesi penuh, WhatsApp saya.
 ## SCENE 7 - DOA (2:50-3:00)
 Wa salla Allahu ala Sayyidina Muhammad, wa ala alihi wa sahbihi wa sallam. Walhamdulillahi Rabbil Alamin.
 Hujan Adalah Saksi. Tengkujuh. Jalur Sendiri. Daulat.
-Saya Dato' Keramat. Langkasuka. Titi Gajah.
+Saya Dato' Keramat. Anak kelahiran Langgar, Alor Setar. Langkasuka. Titi Gajah identiti saya.
 Hubungi: WhatsApp 017-4847353 - lailawanahar1980@gmail.com
 
 ## Nota Semakan
