@@ -23,3 +23,12 @@
 
 ---
 Nota: Teks Jawi di atas untuk poster. Sejarah Langkasuka dan Sungai Batu dirujuk dalam SEMAKAN-DAKWAAN-SUNGAI-BATU.md, SENARAI-KERAJAAN-SAH.md dan PEWARIS-SAH.md. Identiti projek diasingkan daripada fakta sah.
+
+## ڤرخدمتن
+
+ڤرخدمتن ميقارل اورا
+- اوروتن تراديسيونل جاري كاكي
+- اوروتن تراديسيونل بادن
+- اونتوق راس لݢ دان ريهت
+- بوكن ݢنتي راوتن دوكتور
+- ڤڠالمن 20 تاهون - سيجيل DIAMOND
