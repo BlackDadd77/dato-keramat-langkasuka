@@ -27,7 +27,7 @@ Selagi Panji ni tegak, selagi tu lah Daulat tu tegak. Bukan daulat saya. Daulat 
 ## SCENE 6 - MIRACLE AURA (2:20-2:50)
 Kerja saya merawat. Miracle Aura. Urut Jari Kaki Dan Badan. 20 Tahun. DIAMOND.
 Saya buat urutan tradisional jari kaki dan badan untuk rasa lega dan rehat. Bukan ganti rawatan doktor.
-Just $10 for 10 minutes. Sesi penuh, WhatsApp saya.
+Harga perkhidmatan RM80 sejam, USD30 per hour. WhatsApp saya untuk booking.
 
 ## SCENE 7 - DOA (2:50-3:00)
 Wa salla Allahu ala Sayyidina Muhammad, wa ala alihi wa sahbihi wa sallam. Walhamdulillahi Rabbil Alamin.

@@ -21,7 +21,7 @@ dan bukan ganti doktor. Kaki kebas, darah tidak lancar
 atau sakit berterusan perlu diperiksa doktor dahulu.
 
 ## Harga
-Just $10 for 10 minutes. Sesi penuh - hubungi untuk butiran & booking.
+Harga Perkhidmatan: RM80 sejam / USD30 per hour. Hubungi untuk butiran dan booking.
 
 ## Hubungi
 WhatsApp: 017-4847353
