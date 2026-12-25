@@ -1,19 +1,18 @@
-AUDIT RUJUKAN QURAN & HADIS — 2026-12-26T01:53:28
+AUDIT RUJUKAN QURAN & HADIS — 2026-12-26T01:54:35
 Skema: 2.0-takhrij
 Jumlah bab disemak: 7
 ------------------------------------------------------------------------
 Bab 1 (Thaghut): Quran=6 | Hadis=1 | Status=disahkan_kitab_rasmi
 Bab 2 (Al-Wala' & Al-Bara'): Quran=4 | Hadis=1 | Status=disahkan_kitab_rasmi
 Bab 3 (Al-Hakimiyyah & Maqasid Syariah): Quran=4 | Hadis=1 | Status=disahkan_kitab_rasmi
-Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu): Quran=4 | Hadis=1 | Status=disahkan_kitab_rasmi
 Bab 5 (Fitnah Zaman & Epistemologi): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
 Bab 6 (Ribat & Thabat): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
 Bab 7 (Umran & Amanah Peradaban): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
 ------------------------------------------------------------------------
 Entri kosong/belum lengkap (kitab, no_hadis, darjah): 0
 (tiada - semua entri sudah ada kitab, no_hadis, darjah)
-Status belum disahkan_kitab_rasmi: 4
-[PENDING] Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu) #1: status=verifikasi_nombor_di_kitab -> Sahih al-Bukhari no 1 (Sahih)
+Status belum disahkan_kitab_rasmi: 3
 [PENDING] Bab 5 (Fitnah Zaman & Epistemologi) #1: status=verifikasi_nombor_di_kitab -> Sahih Muslim no 5 (Sahih)
 [PENDING] Bab 6 (Ribat & Thabat) #1: status=verifikasi_nombor_di_kitab -> Sahih Muslim no 1913 (Sahih)
 [PENDING] Bab 7 (Umran & Amanah Peradaban) #1: status=verifikasi_nombor_di_kitab -> Sahih al-Bukhari no 6496 (Sahih)
