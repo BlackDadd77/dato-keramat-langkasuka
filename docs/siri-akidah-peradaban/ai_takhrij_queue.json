@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:42:49",
+  "generated_at": "2026-12-26T01:21:44",
   "mode": "export-md",
   "source": "rujukan_quran_hadis.json",
   "guardrail": "no_auto_sahih_lock",
@@ -24,15 +24,11 @@
         "Sahih al-Bukhari",
         "Sahih Muslim"
       ],
-      "current_kitab": "",
-      "current_no_hadis": "",
-      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_kitab": "Sunan Abi Dawud",
+      "current_no_hadis": "3251",
+      "current_darjah": "Sahih",
       "current_status": "verifikasi_nombor_di_kitab",
-      "missing_fields": [
-        "kitab",
-        "no_hadis",
-        "darjah"
-      ],
+      "missing_fields": [],
       "ai_suggested_status": "menunggu_verifikasi_manusia",
       "search_hints": [
         "Kitab al-Iman",
@@ -57,15 +53,11 @@
         "Sunan Abi Dawud",
         "Musnad Ahmad"
       ],
-      "current_kitab": "",
-      "current_no_hadis": "",
-      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_kitab": "Sunan Abi Dawud",
+      "current_no_hadis": "4681",
+      "current_darjah": "Hasan",
       "current_status": "verifikasi_nombor_di_kitab",
-      "missing_fields": [
-        "kitab",
-        "no_hadis",
-        "darjah"
-      ],
+      "missing_fields": [],
       "ai_suggested_status": "menunggu_verifikasi_manusia",
       "search_hints": [
         "al-hubb wa al-bughd fillah",
@@ -90,15 +82,11 @@
         "Sahih Muslim",
         "Sunan an-Nasa'i"
       ],
-      "current_kitab": "",
-      "current_no_hadis": "",
-      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_kitab": "Sahih al-Bukhari",
+      "current_no_hadis": "893",
+      "current_darjah": "Sahih",
       "current_status": "verifikasi_nombor_di_kitab",
-      "missing_fields": [
-        "kitab",
-        "no_hadis",
-        "darjah"
-      ],
+      "missing_fields": [],
       "ai_suggested_status": "menunggu_verifikasi_manusia",
       "search_hints": [
         "Kitab al-Imarah",
@@ -123,15 +111,11 @@
         "Sahih al-Bukhari",
         "Sahih Muslim"
       ],
-      "current_kitab": "",
-      "current_no_hadis": "",
-      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_kitab": "Sahih al-Bukhari",
+      "current_no_hadis": "1",
+      "current_darjah": "Sahih",
       "current_status": "verifikasi_nombor_di_kitab",
-      "missing_fields": [
-        "kitab",
-        "no_hadis",
-        "darjah"
-      ],
+      "missing_fields": [],
       "ai_suggested_status": "menunggu_verifikasi_manusia",
       "search_hints": [
         "Kitab al-Riqaq",
@@ -156,15 +140,11 @@
         "Sahih Muslim (Muqaddimah)",
         "Sunan Abi Dawud"
       ],
-      "current_kitab": "",
-      "current_no_hadis": "",
-      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_kitab": "Sahih Muslim",
+      "current_no_hadis": "5",
+      "current_darjah": "Sahih",
       "current_status": "verifikasi_nombor_di_kitab",
-      "missing_fields": [
-        "kitab",
-        "no_hadis",
-        "darjah"
-      ],
+      "missing_fields": [],
       "ai_suggested_status": "menunggu_verifikasi_manusia",
       "search_hints": [
         "Muqaddimah Sahih Muslim",
@@ -189,15 +169,11 @@
         "Sahih Muslim",
         "Jami' at-Tirmidhi"
       ],
-      "current_kitab": "",
-      "current_no_hadis": "",
-      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_kitab": "Sahih Muslim",
+      "current_no_hadis": "1913",
+      "current_darjah": "Sahih",
       "current_status": "verifikasi_nombor_di_kitab",
-      "missing_fields": [
-        "kitab",
-        "no_hadis",
-        "darjah"
-      ],
+      "missing_fields": [],
       "ai_suggested_status": "menunggu_verifikasi_manusia",
       "search_hints": [
         "Kitab al-Jihad wa al-Siyar",
@@ -222,15 +198,11 @@
         "Sahih al-Bukhari",
         "Sahih Muslim"
       ],
-      "current_kitab": "",
-      "current_no_hadis": "",
-      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_kitab": "Sahih al-Bukhari",
+      "current_no_hadis": "6496",
+      "current_darjah": "Sahih",
       "current_status": "verifikasi_nombor_di_kitab",
-      "missing_fields": [
-        "kitab",
-        "no_hadis",
-        "darjah"
-      ],
+      "missing_fields": [],
       "ai_suggested_status": "menunggu_verifikasi_manusia",
       "search_hints": [
         "Kitab al-Buyu'",
