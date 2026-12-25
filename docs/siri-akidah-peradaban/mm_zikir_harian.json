@@ -1,0 +1,47 @@
+{
+  "mm_zikir_harian": true,
+  "disiplin": "2_sumber_sahaja: AlQuran + Hadis",
+  "peringatan": "Hadis di bawah BELUM disahkan_kitab_rasmi - tunggu SAH-semak-kitab tuan",
+  "asas_tujuan_mm": {
+    "surah": "Az-Zariyat 51:56",
+    "arab": "Wa ma khalaqtul jinna wal-insa illa liya'budun",
+    "maksud": "Tidaklah Aku ciptakan jin dan manusia melainkan supaya mereka beribadat kepada-Ku",
+    "kaitan_mm": "Zikir pagi + petang adalah ibadah harian MM"
+  },
+  "pagi": {
+    "waktu": "Lepas Subuh",
+    "dalil_quran": [
+      "Ar-Rum 17-18",
+      "Al-Ahzab 41-42"
+    ],
+    "zikir": [
+      "SubhanAllah 33",
+      "Alhamdulillah 33",
+      "La ilaha illAllah 33",
+      "Allahu Akbar 33",
+      "La hawla wa la quwwata illa billahil aliyyil azim 10"
+    ],
+    "dalil_hadis": [
+      "Sahih Muslim 2137",
+      "Sahih al-Bukhari 4205 / Sahih Muslim 2704"
+    ]
+  },
+  "petang": {
+    "waktu": "Lepas Asar",
+    "dalil_quran": [
+      "Ar-Rum 17-18",
+      "Ghafir 55"
+    ],
+    "zikir": [
+      "SubhanAllah 33",
+      "Alhamdulillah 33",
+      "La ilaha illAllah 33",
+      "Allahu Akbar 33",
+      "La hawla wa la quwwata illa billahil aliyyil azim 10"
+    ],
+    "dalil_hadis": [
+      "Sahih Muslim 2137",
+      "Sahih al-Bukhari 4205 / Sahih Muslim 2704"
+    ]
+  }
+}
