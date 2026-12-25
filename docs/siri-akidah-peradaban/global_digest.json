@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:13:49",
+  "generated_at": "2026-12-26T00:18:59",
   "repo": "BlackDadd77/dato-keramat-langkasuka",
   "mode": "read-only",
   "chapters_count": 7,
@@ -13,14 +13,20 @@
     "locked": true
   },
   "locales": {
-    "ms": "active",
-    "ms-Arab": "active",
-    "ar": "active",
-    "en": "active"
-  },
-  "channels": {
-    "telegram": false,
-    "whatsapp": false,
-    "html": false
+    "ms": "Bahasa Melayu",
+    "ms-Arab": "Jawi",
+    "ar": "العربية",
+    "en": "English",
+    "id": "Bahasa Indonesia",
+    "th": "ไทย",
+    "zh": "中文",
+    "ja": "日本語",
+    "ko": "한국어",
+    "fr": "Français",
+    "de": "Deutsch",
+    "es": "Español",
+    "tr": "Türkçe",
+    "ur": "اردو",
+    "bn": "বাংলা"
   }
 }
