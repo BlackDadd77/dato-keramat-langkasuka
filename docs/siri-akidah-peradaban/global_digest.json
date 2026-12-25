@@ -1,32 +1,102 @@
 {
-  "generated_at": "2026-12-26T01:57:53",
-  "repo": "BlackDadd77/dato-keramat-langkasuka",
-  "mode": "read-only",
+  "tarikh": "2026-12-26 02:03",
+  "disiplin": "AlQuran + Hadis",
+  "digest": [
+    {
+      "bab": 1,
+      "topic": "Thaghut",
+      "quran": [
+        "2:256",
+        "4:51",
+        "4:60",
+        "5:60",
+        "16:36",
+        "39:17"
+      ],
+      "hadis": "Sunan Abi Dawud 3251 (sahih)",
+      "status": "disahkan_kitab_rasmi",
+      "publish_text": "SIRI AKIDAH PERADABAN Bab 1: Thaghut. Dalil Quran: 2:256, 4:51, 4:60, 5:60, 16:36, 39:17. Hadis: Sunan Abi Dawud 3251 (sahih) - Disahkan kitab rasmi."
+    },
+    {
+      "bab": 2,
+      "topic": "Al-Wala' & Al-Bara'",
+      "quran": [
+        "60:4",
+        "5:55",
+        "2:256",
+        "9:71"
+      ],
+      "hadis": "Sunan Abi Dawud 4681 (hasan)",
+      "status": "disahkan_kitab_rasmi",
+      "publish_text": "SIRI AKIDAH PERADABAN Bab 2: Al-Wala' & Al-Bara'. Dalil Quran: 60:4, 5:55, 2:256, 9:71. Hadis: Sunan Abi Dawud 4681 (hasan) - Disahkan kitab rasmi."
+    },
+    {
+      "bab": 3,
+      "topic": "Al-Hakimiyyah & Maqasid Syariah",
+      "quran": [
+        "5:44-50",
+        "4:58-59",
+        "21:107",
+        "16:90"
+      ],
+      "hadis": "Sahih al-Bukhari 893 (sahih)",
+      "status": "disahkan_kitab_rasmi",
+      "publish_text": "SIRI AKIDAH PERADABAN Bab 3: Al-Hakimiyyah & Maqasid Syariah. Dalil Quran: 5:44-50, 4:58-59, 21:107, 16:90. Hadis: Sahih al-Bukhari 893 (sahih) - Disahkan kitab rasmi."
+    },
+    {
+      "bab": 4,
+      "topic": "Tazkiyah al-Nafs & Hawa Nafsu",
+      "quran": [
+        "91:7-10",
+        "45:23",
+        "12:53",
+        "79:40-41"
+      ],
+      "hadis": "Sahih al-Bukhari 1 (sahih)",
+      "status": "disahkan_kitab_rasmi",
+      "publish_text": "SIRI AKIDAH PERADABAN Bab 4: Tazkiyah al-Nafs & Hawa Nafsu. Dalil Quran: 91:7-10, 45:23, 12:53, 79:40-41. Hadis: Sahih al-Bukhari 1 (sahih) - Disahkan kitab rasmi."
+    },
+    {
+      "bab": 5,
+      "topic": "Fitnah Zaman & Epistemologi",
+      "quran": [
+        "49:6",
+        "17:36",
+        "24:11-16",
+        "2:159"
+      ],
+      "hadis": "Sahih Muslim 5 (sahih)",
+      "status": "disahkan_kitab_rasmi",
+      "publish_text": "SIRI AKIDAH PERADABAN Bab 5: Fitnah Zaman & Epistemologi. Dalil Quran: 49:6, 17:36, 24:11-16, 2:159. Hadis: Sahih Muslim 5 (sahih) - Disahkan kitab rasmi."
+    },
+    {
+      "bab": 6,
+      "topic": "Ribat & Thabat",
+      "quran": [
+        "3:200",
+        "14:27",
+        "8:45-46",
+        "46:13"
+      ],
+      "hadis": "Sahih Muslim 1913 (sahih)",
+      "status": "disahkan_kitab_rasmi",
+      "publish_text": "SIRI AKIDAH PERADABAN Bab 6: Ribat & Thabat. Dalil Quran: 3:200, 14:27, 8:45-46, 46:13. Hadis: Sahih Muslim 1913 (sahih) - Disahkan kitab rasmi."
+    },
+    {
+      "bab": 7,
+      "topic": "Umran & Amanah Peradaban",
+      "quran": [
+        "11:61",
+        "28:77",
+        "2:30",
+        "33:72"
+      ],
+      "hadis": "Sahih al-Bukhari 6496 (sahih)",
+      "status": "disahkan_kitab_rasmi",
+      "publish_text": "SIRI AKIDAH PERADABAN Bab 7: Umran & Amanah Peradaban. Dalil Quran: 11:61, 28:77, 2:30, 33:72. Hadis: Sahih al-Bukhari 6496 (sahih) - Disahkan kitab rasmi."
+    }
+  ],
+  "generated_at": "2026-12-26T02:03:45",
   "chapters_count": 7,
-  "pending_hadith_refs": 0,
-  "locked_web_heading": {
-    "surah": "Adh-Dhariyat",
-    "ayat": "51:56",
-    "arabic": "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ",
-    "jawi_label": "عقيـدة دان عبودية — سورة الذاريات (٥١:٥٦)",
-    "ms": "Tidak Aku jadikan jin dan manusia melainkan supaya mereka beribadat kepada-Ku",
-    "locked": true
-  },
-  "locales": {
-    "ms": "Bahasa Melayu",
-    "ms-Arab": "Jawi",
-    "ar": "العربية",
-    "en": "English",
-    "id": "Bahasa Indonesia",
-    "th": "ไทย",
-    "zh": "中文",
-    "ja": "日本語",
-    "ko": "한국어",
-    "fr": "Français",
-    "de": "Deutsch",
-    "es": "Español",
-    "tr": "Türkçe",
-    "ur": "اردو",
-    "bn": "বাংলা"
-  }
+  "pending_hadith_refs": 0
 }

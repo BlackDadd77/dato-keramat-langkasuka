@@ -1,0 +1,43 @@
+{
+  "mm_saluran_rasmi": true,
+  "tarikh_lancar": "2026-12-26 02:03",
+  "disiplin": "2_sumber_sahaja: AlQuran + Hadis",
+  "status": "7/7 disahkan_kitab_rasmi, kosong=0, pending=0",
+  "pipelines": {
+    "telegram": {
+      "fail": "global_channels.html",
+      "status": "siap_dihantar_ke_fail",
+      "nota": "Sambung bot Telegram @BotFather untuk auto-post"
+    },
+    "whatsapp": {
+      "fail": "channel_whatsapp.txt",
+      "status": "siap_dihantar_ke_fail",
+      "nota": "Sambung WhatsApp Channel / WhatsApp Business untuk auto-post"
+    },
+    "facebook": {
+      "fail": "mm.html",
+      "status": "siap_dihantar_ke_fail",
+      "nota": "Post mm.html / mm_variasi.json ke Page"
+    },
+    "instagram": {
+      "fail": "mm_variasi.json",
+      "status": "siap_dihantar_ke_fail",
+      "nota": "Guna variasi ringkas untuk caption"
+    },
+    "threads": {
+      "fail": "mm_variasi.json",
+      "status": "siap_dihantar_ke_fail",
+      "nota": "Guna variasi lembut untuk Threads"
+    },
+    "github_pages": {
+      "fail": "mm.html",
+      "status": "siap_auto_push_autopilot",
+      "nota": "Autopilot push ke GitHub Pages"
+    },
+    "email_digest": {
+      "fail": "global_digest.json",
+      "status": "siap_dihantar_ke_fail",
+      "nota": "Hantar digest kepada senarai email"
+    }
+  }
+}
