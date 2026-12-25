@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "series": "Siri Akidah & Peradaban (Bab 1-7)",
+    "repo": "BlackDadd77/dato-keramat-langkasuka",
+    "policy": "Pisahkan ayat al-Quran, hadis sahih (wajib semak kitab asal: Bukhari/Muslim/Sunan), dan naratif budaya/sejarah."
+  },
+  "chapters": [
+    {
+      "bab": 1,
+      "topic": "Thaghut",
+      "jawi": "طاغوت",
+      "quran": ["2:256", "4:51", "4:60", "5:60", "16:36", "39:17"],
+      "hadith_refs": [
+        {"theme": "Larangan berhala, sumpah selain Allah & ketaatan mutlak makhluk", "collections": ["Sahih al-Bukhari", "Sahih Muslim"], "status": "verifikasi_nombor_di_kitab"}
+      ]
+    },
+    {
+      "bab": 2,
+      "topic": "Al-Wala' & Al-Bara'",
+      "jawi": "الولاء والبراء",
+      "quran": ["60:4", "5:55", "2:256", "9:71"],
+      "hadith_refs": [
+        {"theme": "Tali keimanan (cinta dan benci kerana Allah) serta adab keadilan", "collections": ["Sunan Abi Dawud", "Musnad Ahmad"], "status": "verifikasi_nombor_di_kitab"}
+      ]
+    },
+    {
+      "bab": 3,
+      "topic": "Al-Hakimiyyah & Maqasid Syariah",
+      "jawi": "حاكمية دان مقاصد شرعية",
+      "quran": ["5:44-50", "4:58-59", "21:107", "16:90"],
+      "hadith_refs": [
+        {"theme": "Amanah pemerintahan, keadilan penghukuman & larangan kezaliman", "collections": ["Sahih Muslim", "Sunan an-Nasa'i"], "status": "verifikasi_nombor_di_kitab"}
+      ]
+    },
+    {
+      "bab": 4,
+      "topic": "Tazkiyah al-Nafs & Hawa Nafsu",
+      "jawi": "تزكية النفس دان هواء نفسو",
+      "quran": ["91:7-10", "45:23", "12:53", "79:40-41"],
+      "hadith_refs": [
+        {"theme": "Muhasabah, ikhlas niat, menjaga lisan & memerangi kesombongan", "collections": ["Sahih al-Bukhari", "Sahih Muslim"], "status": "verifikasi_nombor_di_kitab"}
+      ]
+    },
+    {
+      "bab": 5,
+      "topic": "Fitnah Zaman & Epistemologi",
+      "jawi": "فتنة زمان دان ايڤيستيمولوݢي",
+      "quran": ["49:6", "17:36", "24:11-16", "2:159"],
+      "hadith_refs": [
+        {"theme": "Bahaya berdusta/menyebar setiap yang didengar & adab tabayyun", "collections": ["Sahih Muslim (Muqaddimah)", "Sunan Abi Dawud"], "status": "verifikasi_nombor_di_kitab"}
+      ]
+    },
+    {
+      "bab": 6,
+      "topic": "Ribat & Thabat",
+      "jawi": "رباط دان ثبات",
+      "quran": ["3:200", "14:27", "8:45-46", "46:13"],
+      "hadith_refs": [
+        {"theme": "Keutamaan murabatah/berkawal, istiqamah & keteguhan komuniti", "collections": ["Sahih Muslim", "Jami' at-Tirmidhi"], "status": "verifikasi_nombor_di_kitab"}
+      ]
+    },
+    {
+      "bab": 7,
+      "topic": "Umran & Amanah Peradaban",
+      "jawi": "عمران دان امانه ڤرادبن",
+      "quran": ["11:61", "28:77", "2:30", "33:72"],
+      "hadith_refs": [
+        {"theme": "Amanah kepemimpinan, kejujuran muamalah & memakmurkan bumi", "collections": ["Sahih al-Bukhari", "Sahih Muslim"], "status": "verifikasi_nombor_di_kitab"}
+      ]
+    }
+  ]
+}
