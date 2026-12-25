@@ -46,5 +46,15 @@
     ],
     "status": "disahkan_kitab_rasmi"
   },
-  "pengesahan_tuan": "SAH-semak-kitab"
+  "pengesahan_tuan": "SAH-semak-kitab",
+  "pembuka_mm": {
+    "bismillah": "Bismillahirrahmanirrahim",
+    "bismillah_arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    "maksud_bismillah": "Dengan nama Allah Yang Maha Pemurah lagi Maha Mengasihani",
+    "salam": "Assalamualaikum warahmatullahi wabarakatuh",
+    "salam_arab": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+    "maksud_salam": "Sejahtera ke atas kamu, rahmat Allah dan keberkatan-Nya",
+    "dalil_quran": "Al-Fatihah 1:1 - Bismillahirrahmanirrahim",
+    "dalil_hadis_salam": "Sahih al-Bukhari 6235 / Sahih Muslim 2160 - Sebarkan salam - BELUM disahkan_kitab_rasmi, tunggu SAH-semak-kitab tuan"
+  }
 }
