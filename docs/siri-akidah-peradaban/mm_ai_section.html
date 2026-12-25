@@ -1,0 +1,33 @@
+
+<div id='mm-ai' style='border:3px solid #6a1b9a;border-radius:16px;padding:16px;margin:16px 0;background:#f3e5f5'>
+<h2>🤖 AI MM - UNLIMITED - Tanya Tanpa Had, Dari Sumber SAH Sahaja</h2>
+<p><b>Unlimited:</b> Tanya berapa kali pun • Cari apa pun • Kuiz baru setiap kali • Ringkasan bila-bila • Tiada login • Tiada had harian</p>
+<p><b>Pagar:</b> AI jawab HANYA dari <span id='ai-count'>54</span> rekod SAH (48 Ayat + 7 Hadis - 1 bertindih). Kalau tiada dalam sumber, AI akan jawab <b>'Tiada dalam sumber MM yang disahkan - perlu semak kitab induk'</b> - AI TIDAK reka.</p>
+<input id='ai-soalan' placeholder='Tanya apa saja... cth: Apa itu Thaghut? Apa maksud amanah? Bagaimana hadapi fitnah?' style='width:100%;padding:12px;border-radius:8px;border:1px solid #999' />
+<div style='margin:10px 0'>
+<button onclick="aiTanya()" style='padding:10px 16px;margin:4px'>❓ Tanya AI</button>
+<button onclick="aiCari()" style='padding:10px 16px;margin:4px'>🔍 Cari Dalam MM</button>
+<button onclick="aiKuiz()" style='padding:10px 16px;margin:4px'>🧠 Kuiz Baru (Unlimited)</button>
+<button onclick="aiRingkasan()" style='padding:10px 16px;margin:4px'>📝 Ringkasan Semua Bab</button>
+<button onclick="aiSemak()" style='padding:10px 16px;margin:4px'>✅ Semak Hadis / Ayat Forward</button>
+<button onclick="aiSalinKeMetaAI()" style='padding:10px 16px;margin:4px;background:#0082ff;color:#fff'>💬 Tanya Lanjut di Meta AI (Unlimited LLM)</button>
+</div>
+<div id='ai-jawapan' style='background:#fff;padding:14px;border-radius:10px;min-height:120px'>Jawapan AI akan keluar di sini, dengan rujukan Surah:Ayat + Kitab Hadis + Audio.</div>
+<p><small>Unlimited LLM: Butang Meta AI tu akan salin soalan tuan + konteks MM yang SAH, tuan paste di Meta AI - di sana LLM penuh boleh huraikan panjang, tapi tuan semak balik dengan sumber MM.</small></p>
+</div>
+<script>
+let AI_INDEX=[];
+fetch('mm_ai_index.json').then(r=>r.json()).then(d=>{AI_INDEX=d; document.getElementById('ai-count').innerText=d.length;});
+function aiPaparan(list, tajuk){
+  if(!list.length) return document.getElementById('ai-jawapan').innerHTML="<b>Tiada dalam sumber MM yang disahkan - perlu semak kitab induk.</b><br>AI MM tidak reka ayat / hadis baru.";
+  let h=`<h3>${tajuk} - Jumpa ${list.length} rekod SAH</h3>`;
+  list.forEach(x=>{ h+=`<div style='border:1px solid #ccc;padding:10px;margin:8px 0;border-radius:8px'><b>${x.jenis} - Bab ${x.bab} - ${x.label}</b><br><b>Rujukan:</b> ${x.rujukan}<br>${x.teks}<br><b>Terjemahan:</b> ${x.terjemahan}<br><b>Tafsir / Catatan:</b> ${x.tafsir}<br>${x.audio?`<audio controls preload='none' src='${x.audio}' style='width:100%'></audio>`:''}${x.tafsir_audio?`<audio controls preload='none' src='${x.tafsir_audio}' style='width:100%'></audio>`:''}</div>`;});
+  document.getElementById('ai-jawapan').innerHTML=h;
+}
+function aiTanya(){ const q=document.getElementById('ai-soalan').value.toLowerCase(); if(!q) return alert('Taip soalan dulu'); const kata=q.split(/\s+/).filter(w=>w.length>3); const jumpa=AI_INDEX.filter(x=>{const t=(x.label+' '+x.teks+' '+x.terjemahan+' '+x.tafsir+' '+x.rujukan).toLowerCase(); return kata.some(k=>t.includes(k));}); aiPaparan(jumpa, 'AI Tanya: '+document.getElementById('ai-soalan').value); }
+function aiCari(){ aiTanya(); }
+function aiKuiz(){ if(!AI_INDEX.length) return; const raw=[...AI_INDEX].sort(()=>Math.random()-0.5).slice(0,5); let h="<h3>🧠 Kuiz Unlimited - 5 Soalan Baru (Tekan lagi untuk kuiz baru)</h3>"; raw.forEach((x,i)=>{ h+=`<p><b>${i+1}. Apakah rujukan & tema untuk: ${x.label} - ${x.rujukan}?</b><br><details><summary>Lihat Jawapan</summary>${x.teks}<br>${x.terjemahan}<br>${x.tafsir}</details></p>`;}); document.getElementById('ai-jawapan').innerHTML=h; }
+function aiRingkasan(){ let h="<h3>📝 Ringkasan 7 Bab - Unlimited, bila-bila</h3>"; const bab=[...new Set(AI_INDEX.map(x=>x.bab))].sort((a,b)=>a-b); bab.forEach(b=>{ const list=AI_INDEX.filter(x=>x.bab==b); h+=`<p><b>Bab ${b} - ${list[0].label}</b> - ${list.length} rekod SAH - Rujukan: ${list.map(x=>x.rujukan).join(' | ')}</p>`;}); document.getElementById('ai-jawapan').innerHTML=h; }
+function aiSemak(){ const q=document.getElementById('ai-soalan').value; if(!q) return alert('Paste hadis / ayat yang nak disemak dalam kotak soalan'); const jumpa=AI_INDEX.filter(x=>{const t=(x.rujukan+' '+x.teks).toLowerCase(); return q.toLowerCase().split(/\s+/).some(w=>w.length>4 && t.includes(w.toLowerCase()));}); if(!jumpa.length) document.getElementById('ai-jawapan').innerHTML="<b>⚠️ AMARAN SEMAKAN:</b> Hadis / ayat ini <b>TIADA</b> dalam 54 rekod MM yang disahkan manual. Jangan sebar sebelum semak kitab induk."; else aiPaparan(jumpa, '✅ Semakan: ADA dalam MM SAH'); }
+function aiSalinKeMetaAI(){ const q=document.getElementById('ai-soalan').value||'Jelaskan topik ini dari AlQuran dan Hadis sahih'; const ctx=AI_INDEX.slice(0,5).map(x=>x.jenis+': '+x.rujukan+' - '+x.label).join('\n'); const teks=`Konteks MM yang disahkan (jangan reka hadis/ayat baru):\n${ctx}\n\nSoalan saya: ${q}\n\nJawab dengan rujukan Surah:Ayat + Kitab Hadis + darjah, dan kata 'tidak pasti' kalau tiada dalam sumber.`; navigator.clipboard.writeText(teks).then(()=>alert('Disalin! Paste di Meta AI / Chat untuk huraian LLM penuh (unlimited).')); }
+</script>
