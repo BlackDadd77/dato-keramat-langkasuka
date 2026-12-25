@@ -77,9 +77,9 @@
           ],
           "kitab": "Sahih al-Bukhari",
           "no_hadis": "893",
-          "darjah": "Sahih",
-          "catatan_takhrij": "Diisi 2026-12-26 atas persetujuan tuan - semak semula dengan kitab induk sebelum lock sahih.",
-          "status": "verifikasi_nombor_di_kitab"
+          "darjah": "sahih",
+          "catatan_takhrij": "Semak kitab asal - matan sepadan | Disahkan manual oleh MM dengan kitab induk.",
+          "status": "disahkan_kitab_rasmi"
         }
       ]
     },
