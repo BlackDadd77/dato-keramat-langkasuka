@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-26T00:13:49",
+  "repo": "BlackDadd77/dato-keramat-langkasuka",
+  "mode": "read-only",
+  "chapters_count": 7,
+  "pending_hadith_refs": 7,
+  "locked_web_heading": {
+    "surah": "Adh-Dhariyat",
+    "ayat": "51:56",
+    "arabic": "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ",
+    "jawi_label": "عقيـدة دان عبودية — سورة الذاريات (٥١:٥٦)",
+    "ms": "Tidak Aku jadikan jin dan manusia melainkan supaya mereka beribadat kepada-Ku",
+    "locked": true
+  },
+  "locales": {
+    "ms": "active",
+    "ms-Arab": "active",
+    "ar": "active",
+    "en": "active"
+  },
+  "channels": {
+    "telegram": false,
+    "whatsapp": false,
+    "html": false
+  }
+}
