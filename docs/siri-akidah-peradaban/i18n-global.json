@@ -1,0 +1,77 @@
+{
+  "ms": {
+    "dir": "ltr", "badge": "PDF · Bab 1–7", "title": "Siri Akidah & Peradaban",
+    "desc": "Nota rujukan lengkap dari Thaghut, Al-Wala' & Al-Bara', Hakimiyyah & Maqasid, Tazkiyah al-Nafs, Fitnah Zaman, Ribat & Thabat hingga Umran & Amanah.",
+    "dl": "Muat Turun PDF", "read": "Baca di Web", "jawiPage": "Versi Jawi"
+  },
+  "jawi": {
+    "dir": "rtl", "badge": "PDF · باب ١–٧", "title": "سيري عقيدة دان ڤرادبن",
+    "desc": "نوتا روجوعن لڠكڤ دري طاغوت، الولاء والبراء، حاكمية دان مقاصد، تزكية النفس، فتنة زمان، رباط دان ثبات هيڠݢ عمران دان امانه.",
+    "dl": "موات تورون PDF", "read": "باچ د ويب", "jawiPage": "حلامن جاوي"
+  },
+  "en": {
+    "dir": "ltr", "badge": "PDF · Chapters 1–7", "title": "Aqidah & Civilization Series",
+    "desc": "Reference notes from Taghut, Al-Wala' & Al-Bara', Hakimiyyah & Maqasid, Tazkiyah al-Nafs, Fitnah of the Era, Ribat & Thabat to Umran & Amanah.",
+    "dl": "Download PDF", "read": "Read on Web", "jawiPage": "Jawi Edition"
+  },
+  "id": {
+    "dir": "ltr", "badge": "PDF · Bab 1–7", "title": "Seri Akidah & Peradaban",
+    "desc": "Catatan rujukan dari Thaghut, Al-Wala' & Al-Bara', Hakimiyyah & Maqasid, Tazkiyah al-Nafs, Fitnah Zaman, Ribat & Thabat hingga Umran & Amanah.",
+    "dl": "Unduh PDF", "read": "Baca di Web", "jawiPage": "Versi Jawi"
+  },
+  "th": {
+    "dir": "ltr", "badge": "PDF · บทที่ 1–7", "title": "ชุดอะกีดะฮ์และอารยธรรม",
+    "desc": "บันทึกอ้างอิงตั้งแต่ฏอฆูต อัลวาลาอ์และอัลบะรออะฮ์ ฮากิมียะฮ์และมะกอศิด ตัซกียะฮ์อัลนัฟส์ ฟิตนะฮ์แห่งยุค ริบาฏและธะบาต จนถึงอุมรอนและอะมานะฮ์",
+    "dl": "ดาวน์โหลด PDF", "read": "อ่านบนเว็บ", "jawiPage": "ฉบับยาวี"
+  },
+  "ar": {
+    "dir": "rtl", "badge": "PDF · الفصول ١–٧", "title": "سلسلة العقيدة والحضارة",
+    "desc": "ملخص مرجعي من الطاغوت والولاء والبراء والحاكمية والمقاصد وتزكية النفس وفتن العصر والرباط والثبات إلى العمران والأمانة.",
+    "dl": "تحميل PDF", "read": "قراءة على الويب", "jawiPage": "نسخة الجاوي"
+  },
+  "zh": {
+    "dir": "ltr", "badge": "PDF · 第1–7章", "title": "信仰与文明系列笔记",
+    "desc": "涵盖塔古特、忠诚与划界、主权与教法宗旨、净化心灵、时代试炼、守望与坚定，直至文明与信托。",
+    "dl": "下载 PDF", "read": "在线阅读", "jawiPage": "爪夷文版"
+  },
+  "ja": {
+    "dir": "ltr", "badge": "PDF · 第1〜7章", "title": "アキーダと文明シリーズ",
+    "desc": "ターグート、ワラーとバラー、ハーキミーヤとマカーシド、魂の浄化、時代の試練、リバートとサバート、そしてウンラーンとアマーナまで。",
+    "dl": "PDFをダウンロード", "read": "Webで読む", "jawiPage": "ジャウィ版"
+  },
+  "ko": {
+    "dir": "ltr", "badge": "PDF · 1–7장", "title": "아키다와 문명 시리즈",
+    "desc": "타구트, 알왈라와 알바라, 하키미야와 마카시드, 타즈키야, 시대의 피트나, 리바트와 사바트, 움란과 아마나 참고 노트.",
+    "dl": "PDF 다운로드", "read": "웹에서 읽기", "jawiPage": "자위판"
+  },
+  "fr": {
+    "dir": "ltr", "badge": "PDF · Chap. 1–7", "title": "Série Aqida & Civilisation",
+    "desc": "Notes de référence du Taghut, Al-Wala' & Al-Bara', Hakimiyyah & Maqasid, Tazkiyah, Fitnah, Ribat & Thabat jusqu'à Umran & Amanah.",
+    "dl": "Télécharger PDF", "read": "Lire en ligne", "jawiPage": "Édition Jawi"
+  },
+  "de": {
+    "dir": "ltr", "badge": "PDF · Kap. 1–7", "title": "Aqida- & Zivilisationsreihe",
+    "desc": "Referenznotizen von Taghut, Al-Wala' & Al-Bara', Hakimiyyah & Maqasid, Tazkiyah, Fitnah, Ribat & Thabat bis Umran & Amanah.",
+    "dl": "PDF herunterladen", "read": "Im Web lesen", "jawiPage": "Jawi-Ausgabe"
+  },
+  "es": {
+    "dir": "ltr", "badge": "PDF · Cap. 1–7", "title": "Serie Aqida y Civilización",
+    "desc": "Notas de referencia desde Taghut, Al-Wala' & Al-Bara', Hakimiyyah & Maqasid, Tazkiyah, Fitnah, Ribat & Thabat hasta Umran & Amanah.",
+    "dl": "Descargar PDF", "read": "Leer en la web", "jawiPage": "Edición Jawi"
+  },
+  "hi": {
+    "dir": "ltr", "badge": "PDF · अध्याय 1–7", "title": "अक़ीदा और सभ्यता शृंखला",
+    "desc": "ताग़ूत, वला व बरा, हाकिमिय्या व मक़ासिद, तज़्किया, फ़ित्ना, रिबात व सबात से उमरान व अमानत तक संदर्भ नोट्स।",
+    "dl": "PDF डाउनलोड करें", "read": "वेब पर पढ़ें", "jawiPage": "जावी संस्करण"
+  },
+  "ru": {
+    "dir": "ltr", "badge": "PDF · Гл. 1–7", "title": "Серия «Акида и цивилизация»",
+    "desc": "Опорные заметки от тагута, аль-валя и аль-бара, хакимийи и макасид, тазкии, фитны, рибата и сабата до умрана и аманата.",
+    "dl": "Скачать PDF", "read": "Читать в сети", "jawiPage": "Версия джави"
+  },
+  "tr": {
+    "dir": "ltr", "badge": "PDF · Bölüm 1–7", "title": "Akide ve Medeniyet Serisi",
+    "desc": "Tağut, Vela ve Bera, Hakimiyet ve Makasıd, Tezkiye, Fitne, Ribat ve Sebat'tan Ümran ve Emanet'e kaynak notlar.",
+    "dl": "PDF İndir", "read": "Web'de Oku", "jawiPage": "Cavi Sürümü"
+  }
+}
