@@ -1,0 +1,11 @@
+{
+  "mm_sambung_ams_website": true,
+  "ams_master": "http://127.0.0.1:8003",
+  "ams_ai": "http://127.0.0.1:8000/ams/ai/health",
+  "ams_audit": "http://127.0.0.1:8003/admin/akidah/audit-report",
+  "mm_dashboard_local": "docs/siri-akidah-peradaban/mm.html",
+  "mm_dashboard_github": "https://blackdadd77.github.io/dato-keramat-langkasuka/docs/siri-akidah-peradaban/mm.html",
+  "mm_zikir": "docs/siri-akidah-peradaban/mm_zikir_harian.json",
+  "mm_saluran": "docs/siri-akidah-peradaban/global_channels.html",
+  "status": "AKTIF - MM Pembantu Utama AMS Master, sambung dengan Website AMS"
+}
