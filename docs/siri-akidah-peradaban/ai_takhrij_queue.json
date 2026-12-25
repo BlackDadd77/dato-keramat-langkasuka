@@ -1,0 +1,243 @@
+{
+  "generated_at": "2026-12-25T23:40:49",
+  "mode": "export-md",
+  "source": "rujukan_quran_hadis.json",
+  "guardrail": "no_auto_sahih_lock",
+  "total_items": 7,
+  "chapters_with_empty_fields": 7,
+  "items": [
+    {
+      "bab": 1,
+      "topic": "Thaghut",
+      "jawi": "طاغوت",
+      "ref_index": 1,
+      "quran_ayat": [
+        "2:256",
+        "4:51",
+        "4:60",
+        "5:60",
+        "16:36",
+        "39:17"
+      ],
+      "theme": "Larangan berhala, sumpah selain Allah & ketaatan mutlak makhluk",
+      "collections": [
+        "Sahih al-Bukhari",
+        "Sahih Muslim"
+      ],
+      "current_kitab": "",
+      "current_no_hadis": "",
+      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_status": "verifikasi_nombor_di_kitab",
+      "missing_fields": [
+        "kitab",
+        "no_hadis",
+        "darjah"
+      ],
+      "ai_suggested_status": "menunggu_verifikasi_manusia",
+      "search_hints": [
+        "Kitab al-Iman",
+        "bab kufur bi al-taghut",
+        "larangan syirik & sumpah selain Allah"
+      ],
+      "next_cli_example": "~/set_takhrij_bab.sh 1 \"<Kitab Induk>\" \"<No Hadis>\" \"sahih\" \"disahkan_kitab_rasmi\" 1 \"<Catatan takhrij>\""
+    },
+    {
+      "bab": 2,
+      "topic": "Al-Wala' & Al-Bara'",
+      "jawi": "الولاء والبراء",
+      "ref_index": 1,
+      "quran_ayat": [
+        "60:4",
+        "5:55",
+        "2:256",
+        "9:71"
+      ],
+      "theme": "Tali keimanan (cinta dan benci kerana Allah) serta adab keadilan",
+      "collections": [
+        "Sunan Abi Dawud",
+        "Musnad Ahmad"
+      ],
+      "current_kitab": "",
+      "current_no_hadis": "",
+      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_status": "verifikasi_nombor_di_kitab",
+      "missing_fields": [
+        "kitab",
+        "no_hadis",
+        "darjah"
+      ],
+      "ai_suggested_status": "menunggu_verifikasi_manusia",
+      "search_hints": [
+        "al-hubb wa al-bughd fillah",
+        "adab keadilan & muamalah",
+        "hak sesama muslim & jiran"
+      ],
+      "next_cli_example": "~/set_takhrij_bab.sh 2 \"<Kitab Induk>\" \"<No Hadis>\" \"sahih\" \"disahkan_kitab_rasmi\" 1 \"<Catatan takhrij>\""
+    },
+    {
+      "bab": 3,
+      "topic": "Al-Hakimiyyah & Maqasid Syariah",
+      "jawi": "حاكمية دان مقاصد شرعية",
+      "ref_index": 1,
+      "quran_ayat": [
+        "5:44-50",
+        "4:58-59",
+        "21:107",
+        "16:90"
+      ],
+      "theme": "Amanah pemerintahan, keadilan penghukuman & larangan kezaliman",
+      "collections": [
+        "Sahih Muslim",
+        "Sunan an-Nasa'i"
+      ],
+      "current_kitab": "",
+      "current_no_hadis": "",
+      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_status": "verifikasi_nombor_di_kitab",
+      "missing_fields": [
+        "kitab",
+        "no_hadis",
+        "darjah"
+      ],
+      "ai_suggested_status": "menunggu_verifikasi_manusia",
+      "search_hints": [
+        "Kitab al-Imarah",
+        "al-Qada'",
+        "amanah pemerintahan & larangan zulm"
+      ],
+      "next_cli_example": "~/set_takhrij_bab.sh 3 \"<Kitab Induk>\" \"<No Hadis>\" \"sahih\" \"disahkan_kitab_rasmi\" 1 \"<Catatan takhrij>\""
+    },
+    {
+      "bab": 4,
+      "topic": "Tazkiyah al-Nafs & Hawa Nafsu",
+      "jawi": "تزكية النفس دان هواء نفسو",
+      "ref_index": 1,
+      "quran_ayat": [
+        "91:7-10",
+        "45:23",
+        "12:53",
+        "79:40-41"
+      ],
+      "theme": "Muhasabah, ikhlas niat, menjaga lisan & memerangi kesombongan",
+      "collections": [
+        "Sahih al-Bukhari",
+        "Sahih Muslim"
+      ],
+      "current_kitab": "",
+      "current_no_hadis": "",
+      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_status": "verifikasi_nombor_di_kitab",
+      "missing_fields": [
+        "kitab",
+        "no_hadis",
+        "darjah"
+      ],
+      "ai_suggested_status": "menunggu_verifikasi_manusia",
+      "search_hints": [
+        "Kitab al-Riqaq",
+        "ikhlas al-niyyah",
+        "hifz al-lisan & tawadhu"
+      ],
+      "next_cli_example": "~/set_takhrij_bab.sh 4 \"<Kitab Induk>\" \"<No Hadis>\" \"sahih\" \"disahkan_kitab_rasmi\" 1 \"<Catatan takhrij>\""
+    },
+    {
+      "bab": 5,
+      "topic": "Fitnah Zaman & Epistemologi",
+      "jawi": "فتنة زمان دان ايڤيستيمولوݢي",
+      "ref_index": 1,
+      "quran_ayat": [
+        "49:6",
+        "17:36",
+        "24:11-16",
+        "2:159"
+      ],
+      "theme": "Bahaya berdusta/menyebar setiap yang didengar & adab tabayyun",
+      "collections": [
+        "Sahih Muslim (Muqaddimah)",
+        "Sunan Abi Dawud"
+      ],
+      "current_kitab": "",
+      "current_no_hadis": "",
+      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_status": "verifikasi_nombor_di_kitab",
+      "missing_fields": [
+        "kitab",
+        "no_hadis",
+        "darjah"
+      ],
+      "ai_suggested_status": "menunggu_verifikasi_manusia",
+      "search_hints": [
+        "Muqaddimah Sahih Muslim",
+        "kafa bil-mar'i kadhiban",
+        "tabayyun & sanad"
+      ],
+      "next_cli_example": "~/set_takhrij_bab.sh 5 \"<Kitab Induk>\" \"<No Hadis>\" \"sahih\" \"disahkan_kitab_rasmi\" 1 \"<Catatan takhrij>\""
+    },
+    {
+      "bab": 6,
+      "topic": "Ribat & Thabat",
+      "jawi": "رباط دان ثبات",
+      "ref_index": 1,
+      "quran_ayat": [
+        "3:200",
+        "14:27",
+        "8:45-46",
+        "46:13"
+      ],
+      "theme": "Keutamaan murabatah/berkawal, istiqamah & keteguhan komuniti",
+      "collections": [
+        "Sahih Muslim",
+        "Jami' at-Tirmidhi"
+      ],
+      "current_kitab": "",
+      "current_no_hadis": "",
+      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_status": "verifikasi_nombor_di_kitab",
+      "missing_fields": [
+        "kitab",
+        "no_hadis",
+        "darjah"
+      ],
+      "ai_suggested_status": "menunggu_verifikasi_manusia",
+      "search_hints": [
+        "Kitab al-Jihad wa al-Siyar",
+        "fadl al-ribat",
+        "istiqamah & thabat"
+      ],
+      "next_cli_example": "~/set_takhrij_bab.sh 6 \"<Kitab Induk>\" \"<No Hadis>\" \"sahih\" \"disahkan_kitab_rasmi\" 1 \"<Catatan takhrij>\""
+    },
+    {
+      "bab": 7,
+      "topic": "Umran & Amanah Peradaban",
+      "jawi": "عمران دان امانه ڤرادبن",
+      "ref_index": 1,
+      "quran_ayat": [
+        "11:61",
+        "28:77",
+        "2:30",
+        "33:72"
+      ],
+      "theme": "Amanah kepemimpinan, kejujuran muamalah & memakmurkan bumi",
+      "collections": [
+        "Sahih al-Bukhari",
+        "Sahih Muslim"
+      ],
+      "current_kitab": "",
+      "current_no_hadis": "",
+      "current_darjah": "perlu_semak_kitab_rasmi",
+      "current_status": "verifikasi_nombor_di_kitab",
+      "missing_fields": [
+        "kitab",
+        "no_hadis",
+        "darjah"
+      ],
+      "ai_suggested_status": "menunggu_verifikasi_manusia",
+      "search_hints": [
+        "Kitab al-Buyu'",
+        "al-Hisbah",
+        "amanah harta & imarah al-ard"
+      ],
+      "next_cli_example": "~/set_takhrij_bab.sh 7 \"<Kitab Induk>\" \"<No Hadis>\" \"sahih\" \"disahkan_kitab_rasmi\" 1 \"<Catatan takhrij>\""
+    }
+  ]
+}

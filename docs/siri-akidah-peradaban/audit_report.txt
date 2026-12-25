@@ -1,19 +1,29 @@
-AUDIT RUJUKAN QURAN & HADIS — 2026-12-25T23:32:17
+AUDIT RUJUKAN QURAN & HADIS — 2026-12-25T23:40:49
+Skema: 2.0-takhrij
 Jumlah bab disemak: 7
-------------------------------------------------------------
-Bab 1 (Thaghut): Quran=6 rujukan | Status Hadis=verifikasi_nombor_di_kitab
-Bab 2 (Al-Wala' & Al-Bara'): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
-Bab 3 (Al-Hakimiyyah & Maqasid Syariah): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
-Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
-Bab 5 (Fitnah Zaman & Epistemologi): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
-Bab 6 (Ribat & Thabat): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
-Bab 7 (Umran & Amanah Peradaban): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
-------------------------------------------------------------
-Menunggu takhrij/semakan nombor kitab rasmi: 7 item
-  [PENDING] Bab 1 - Thaghut: Larangan berhala, sumpah selain Allah & ketaatan mutlak makhluk -> Sahih al-Bukhari, Sahih Muslim
-  [PENDING] Bab 2 - Al-Wala' & Al-Bara': Tali keimanan (cinta dan benci kerana Allah) serta adab keadilan -> Sunan Abi Dawud, Musnad Ahmad
-  [PENDING] Bab 3 - Al-Hakimiyyah & Maqasid Syariah: Amanah pemerintahan, keadilan penghukuman & larangan kezaliman -> Sahih Muslim, Sunan an-Nasa'i
-  [PENDING] Bab 4 - Tazkiyah al-Nafs & Hawa Nafsu: Muhasabah, ikhlas niat, menjaga lisan & memerangi kesombongan -> Sahih al-Bukhari, Sahih Muslim
-  [PENDING] Bab 5 - Fitnah Zaman & Epistemologi: Bahaya berdusta/menyebar setiap yang didengar & adab tabayyun -> Sahih Muslim (Muqaddimah), Sunan Abi Dawud
-  [PENDING] Bab 6 - Ribat & Thabat: Keutamaan murabatah/berkawal, istiqamah & keteguhan komuniti -> Sahih Muslim, Jami' at-Tirmidhi
-  [PENDING] Bab 7 - Umran & Amanah Peradaban: Amanah kepemimpinan, kejujuran muamalah & memakmurkan bumi -> Sahih al-Bukhari, Sahih Muslim
+------------------------------------------------------------------------
+Bab 1 (Thaghut): Quran=6 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+Bab 2 (Al-Wala' & Al-Bara'): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+Bab 3 (Al-Hakimiyyah & Maqasid Syariah): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+Bab 5 (Fitnah Zaman & Epistemologi): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+Bab 6 (Ribat & Thabat): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+Bab 7 (Umran & Amanah Peradaban): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+------------------------------------------------------------------------
+Entri kosong/belum lengkap (kitab, no_hadis, darjah): 7
+  [KOSONG] Bab 1 (Thaghut) #1: kitab, no_hadis, darjah — Larangan berhala, sumpah selain Allah & ketaatan mutlak makhluk
+  [KOSONG] Bab 2 (Al-Wala' & Al-Bara') #1: kitab, no_hadis, darjah — Tali keimanan (cinta dan benci kerana Allah) serta adab keadilan
+  [KOSONG] Bab 3 (Al-Hakimiyyah & Maqasid Syariah) #1: kitab, no_hadis, darjah — Amanah pemerintahan, keadilan penghukuman & larangan kezaliman
+  [KOSONG] Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu) #1: kitab, no_hadis, darjah — Muhasabah, ikhlas niat, menjaga lisan & memerangi kesombongan
+  [KOSONG] Bab 5 (Fitnah Zaman & Epistemologi) #1: kitab, no_hadis, darjah — Bahaya berdusta/menyebar setiap yang didengar & adab tabayyun
+  [KOSONG] Bab 6 (Ribat & Thabat) #1: kitab, no_hadis, darjah — Keutamaan murabatah/berkawal, istiqamah & keteguhan komuniti
+  [KOSONG] Bab 7 (Umran & Amanah Peradaban) #1: kitab, no_hadis, darjah — Amanah kepemimpinan, kejujuran muamalah & memakmurkan bumi
+------------------------------------------------------------------------
+Status belum disahkan_kitab_rasmi: 7
+  [PENDING] Bab 1 (Thaghut) #1: status=verifikasi_nombor_di_kitab -> Sahih al-Bukhari, Sahih Muslim
+  [PENDING] Bab 2 (Al-Wala' & Al-Bara') #1: status=verifikasi_nombor_di_kitab -> Sunan Abi Dawud, Musnad Ahmad
+  [PENDING] Bab 3 (Al-Hakimiyyah & Maqasid Syariah) #1: status=verifikasi_nombor_di_kitab -> Sahih Muslim, Sunan an-Nasa'i
+  [PENDING] Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu) #1: status=verifikasi_nombor_di_kitab -> Sahih al-Bukhari, Sahih Muslim
+  [PENDING] Bab 5 (Fitnah Zaman & Epistemologi) #1: status=verifikasi_nombor_di_kitab -> Sahih Muslim (Muqaddimah), Sunan Abi Dawud
+  [PENDING] Bab 6 (Ribat & Thabat) #1: status=verifikasi_nombor_di_kitab -> Sahih Muslim, Jami' at-Tirmidhi
+  [PENDING] Bab 7 (Umran & Amanah Peradaban) #1: status=verifikasi_nombor_di_kitab -> Sahih al-Bukhari, Sahih Muslim

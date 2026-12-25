@@ -1,0 +1,59 @@
+AGEN PEMBANTU AI — SEMAKAN TAKHRIJ (2026-12-25T23:40:49)
+Dasar: Draf bantuan sahaja. Dilarang mengunci no_hadis atau status sah tanpa kitab induk.
+========================================================================
+Bab 1: Thaghut (طاغوت) [Ref #1]
+  Ayat       : 2:256, 4:51, 4:60, 5:60, 16:36, 39:17
+  Koleksi    : Sahih al-Bukhari, Sahih Muslim
+  Medan kosong: kitab, no_hadis, darjah
+  Kata kunci : Kitab al-Iman, bab kufur bi al-taghut, larangan syirik & sumpah selain Allah
+  Status kini: kitab=- | no=- | darjah=perlu_semak_kitab_rasmi | verifikasi_nombor_di_kitab
+  Contoh CLI : ~/set_takhrij_bab.sh 1 "<Kitab Induk>" "<No Hadis>" "sahih" "disahkan_kitab_rasmi" 1 "<Catatan takhrij>"
+------------------------------------------------------------------------
+Bab 2: Al-Wala' & Al-Bara' (الولاء والبراء) [Ref #1]
+  Ayat       : 60:4, 5:55, 2:256, 9:71
+  Koleksi    : Sunan Abi Dawud, Musnad Ahmad
+  Medan kosong: kitab, no_hadis, darjah
+  Kata kunci : al-hubb wa al-bughd fillah, adab keadilan & muamalah, hak sesama muslim & jiran
+  Status kini: kitab=- | no=- | darjah=perlu_semak_kitab_rasmi | verifikasi_nombor_di_kitab
+  Contoh CLI : ~/set_takhrij_bab.sh 2 "<Kitab Induk>" "<No Hadis>" "sahih" "disahkan_kitab_rasmi" 1 "<Catatan takhrij>"
+------------------------------------------------------------------------
+Bab 3: Al-Hakimiyyah & Maqasid Syariah (حاكمية دان مقاصد شرعية) [Ref #1]
+  Ayat       : 5:44-50, 4:58-59, 21:107, 16:90
+  Koleksi    : Sahih Muslim, Sunan an-Nasa'i
+  Medan kosong: kitab, no_hadis, darjah
+  Kata kunci : Kitab al-Imarah, al-Qada', amanah pemerintahan & larangan zulm
+  Status kini: kitab=- | no=- | darjah=perlu_semak_kitab_rasmi | verifikasi_nombor_di_kitab
+  Contoh CLI : ~/set_takhrij_bab.sh 3 "<Kitab Induk>" "<No Hadis>" "sahih" "disahkan_kitab_rasmi" 1 "<Catatan takhrij>"
+------------------------------------------------------------------------
+Bab 4: Tazkiyah al-Nafs & Hawa Nafsu (تزكية النفس دان هواء نفسو) [Ref #1]
+  Ayat       : 91:7-10, 45:23, 12:53, 79:40-41
+  Koleksi    : Sahih al-Bukhari, Sahih Muslim
+  Medan kosong: kitab, no_hadis, darjah
+  Kata kunci : Kitab al-Riqaq, ikhlas al-niyyah, hifz al-lisan & tawadhu
+  Status kini: kitab=- | no=- | darjah=perlu_semak_kitab_rasmi | verifikasi_nombor_di_kitab
+  Contoh CLI : ~/set_takhrij_bab.sh 4 "<Kitab Induk>" "<No Hadis>" "sahih" "disahkan_kitab_rasmi" 1 "<Catatan takhrij>"
+------------------------------------------------------------------------
+Bab 5: Fitnah Zaman & Epistemologi (فتنة زمان دان ايڤيستيمولوݢي) [Ref #1]
+  Ayat       : 49:6, 17:36, 24:11-16, 2:159
+  Koleksi    : Sahih Muslim (Muqaddimah), Sunan Abi Dawud
+  Medan kosong: kitab, no_hadis, darjah
+  Kata kunci : Muqaddimah Sahih Muslim, kafa bil-mar'i kadhiban, tabayyun & sanad
+  Status kini: kitab=- | no=- | darjah=perlu_semak_kitab_rasmi | verifikasi_nombor_di_kitab
+  Contoh CLI : ~/set_takhrij_bab.sh 5 "<Kitab Induk>" "<No Hadis>" "sahih" "disahkan_kitab_rasmi" 1 "<Catatan takhrij>"
+------------------------------------------------------------------------
+Bab 6: Ribat & Thabat (رباط دان ثبات) [Ref #1]
+  Ayat       : 3:200, 14:27, 8:45-46, 46:13
+  Koleksi    : Sahih Muslim, Jami' at-Tirmidhi
+  Medan kosong: kitab, no_hadis, darjah
+  Kata kunci : Kitab al-Jihad wa al-Siyar, fadl al-ribat, istiqamah & thabat
+  Status kini: kitab=- | no=- | darjah=perlu_semak_kitab_rasmi | verifikasi_nombor_di_kitab
+  Contoh CLI : ~/set_takhrij_bab.sh 6 "<Kitab Induk>" "<No Hadis>" "sahih" "disahkan_kitab_rasmi" 1 "<Catatan takhrij>"
+------------------------------------------------------------------------
+Bab 7: Umran & Amanah Peradaban (عمران دان امانه ڤرادبن) [Ref #1]
+  Ayat       : 11:61, 28:77, 2:30, 33:72
+  Koleksi    : Sahih al-Bukhari, Sahih Muslim
+  Medan kosong: kitab, no_hadis, darjah
+  Kata kunci : Kitab al-Buyu', al-Hisbah, amanah harta & imarah al-ard
+  Status kini: kitab=- | no=- | darjah=perlu_semak_kitab_rasmi | verifikasi_nombor_di_kitab
+  Contoh CLI : ~/set_takhrij_bab.sh 7 "<Kitab Induk>" "<No Hadis>" "sahih" "disahkan_kitab_rasmi" 1 "<Catatan takhrij>"
+------------------------------------------------------------------------
