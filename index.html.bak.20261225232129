@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dato' Keramat — Langkasuka | Miracle Aura Langkawi</title>
+  <meta name="description" content="Guardian of Sunda Stage Heritage & Traditional Therapist - Miracle Aura Finger Massage in Semenanjung Tanah Melayu termasuk Sabah dan Sarawak. 20 years of experience.">
+  
+  <!-- Open Graph / Pratonton WhatsApp & Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://blackdadd77.github.io/dato-keramat-langkasuka/">
+  <meta property="og:title" content="Dato' Keramat — Langkasuka | Miracle Aura">
+  <meta property="og:description" content="Sunda Stage Heritage & Traditional Reflexology Treatment in Semenanjung Tanah Melayu termasuk Sabah dan Sarawak.">
+  <meta property="og:image" content="https://blackdadd77.github.io/dato-keramat-langkasuka/poster-pentas-sunda.jpg">
+
+  <style>
+    :root {
+      --bg: #0c0c0e;
+      --card: #16161a;
+      --gold: #d4af37;
+      --gold-soft: #f0d77b;
+      --text: #f3f3f5;
+      --muted: #a1a1aa;
+      --wa: #25D366;
+      --border: #2a2a32;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    
+    /* 1. HERO */
+    header.hero {
+      padding: 64px 20px 48px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at top, #1f1b10 0%, var(--bg) 65%);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(212,175,55,0.4);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    header.hero h1 {
+      font-size: clamp(1.9rem, 5vw, 2.8rem);
+      color: var(--gold-soft);
+      margin-bottom: 12px;
+      letter-spacing: 0.03em;
+    }
+    header.hero p.tagline {
+      max-width: 600px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .cta-group { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-wa { background: var(--wa); color: #052e16; }
+    .btn-outline { border: 1px solid var(--gold); color: var(--gold-soft); }
+
+    /* SECTIONS */
+    section { padding: 48px 0; border-bottom: 1px solid var(--border); }
+    h2.section-title {
+      font-size: 1.45rem;
+      color: var(--gold-soft);
+      margin-bottom: 8px;
+    }
+    p.section-sub { color: var(--muted); margin-bottom: 24px; font-size: 0.95rem; }
+
+    /* 2. SERVIS */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .benefits { list-style: none; margin: 16px 0 20px; display: grid; gap: 8px; }
+    .benefits li::before { content: "✦ "; color: var(--gold); }
+    .price-box {
+      background: #1d1a10;
+      border: 1px solid rgba(212,175,55,0.35);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 16px 0 22px;
+      font-size: 0.95rem;
+    }
+    .price-box strong { color: var(--gold-soft); }
+
+    /* 3. KISAH */
+    .story-quote {
+      border-left: 3px solid var(--gold);
+      padding-left: 16px;
+      margin: 20px 0;
+      color: var(--gold-soft);
+      font-style: italic;
+    }
+    .poster-wrap { margin-top: 20px; text-align: center; }
+    .poster-wrap img { max-width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+
+    /* 4. BIOGRAFI & LAMBANG */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .mini-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .mini-card h3 { color: var(--gold); font-size: 0.95rem; margin-bottom: 6px; }
+    .mini-card p, .mini-card ul { color: var(--muted); font-size: 0.92rem; }
+    .mini-card ul { padding-left: 18px; }
+
+    /* 5. TESTIMONI & MEDIA */
+    .quote-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 16px;
+      font-size: 0.94rem;
+    }
+    .quote-card span { display: block; margin-top: 8px; color: var(--gold); font-size: 0.85rem; }
+
+    /* 6. FOOTER */
+    footer {
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer .links { margin: 14px 0; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    footer a { color: var(--gold-soft); text-decoration: none; }
+    footer .dua { margin-top: 18px; font-style: italic; color: #d4d4d8; }
+  </style>
+</head>
+<body>
+
+  <!-- 1. HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="badge">Daulat · Panji Kalimah Tauhid 313</div>
+      <h1>Dato' Keramat — Langkasuka</h1>
+      <p class="tagline">Guardian of Sunda Stage Heritage & Traditional Therapist - Miracle Aura in Semenanjung Tanah Melayu termasuk Sabah dan Sarawak.</p>
+      <div class="cta-group">
+        <a class="btn btn-wa" href="https://wa.me/60174847353?text=Hello%20Dato%27%20Keramat%2C%20I%20want%20to%20ask%20about%20Miracle%20Aura%20slots" target="_blank" rel="noopener">Book a Miracle Aura Session (WhatsApp)</a>
+        <a class="btn btn-outline" href="#kisah">Baca Kisah Langkasuka</a>
+      </div>
+    </div>
+  </header>
+<div style="background:#0b3d2e;color:#fff;text-align:center;padding:16px;border-bottom:2px solid var(--gold)"><strong>STATUS PERKHIDMATAN SEMASA</strong><br>Pulau Tioman &amp; Kawasan Berhampiran<br>Miracle Aura — RM80/jam<br>Transporter AWAN &amp; AWANG HITAM IS TENGKUJUH<br>Depan Masjid Jamek Mukim Pulau Tioman<br>Booking / Admin: <a href="https://wa.me/60174847353" style="color:#ffd700">017-484 7353</a> · <a href="tioman.html" style="color:#ffd700">Detail Tioman</a></div>
+<img src="poster.jpg" alt="Miracle Aura Poster - Dato Keramat Langkasuka" style="width:100%;max-width:860px;display:block;margin:24px auto;border-radius:12px;border:1px solid var(--gold)">
+<a href="biz-card.jpg" target="_blank" style="display:block;max-width:860px;margin:0 auto 24px"><img src="biz-card.jpg" alt="Miracle Aura Business Card - Tap to enlarge" style="width:100%;display:block;border-radius:12px;border:1px solid var(--gold);cursor:zoom-in"></a><p style="text-align:center;color:var(--muted);font-size:0.9rem;margin:-12px 0 24px">👆 Tap Biz Card to enlarge / Tekan untuk besarkan</p>
+
+
+  <main class="container">
+
+    <!-- 2. MIRACLE AURA (SERVIS) -->
+    <section id="servis">
+      <h2 class="section-title">Miracle Aura - Toe & Body Finger Massage</h2>
+      <p class="section-sub">Traditional foot and full-body reflexology treatment by Ahmad Safuan Azrizal (DIAMOND · 20 Years Experience).</p>
+      <div class="card">
+        <p><strong>Treatment Method:</strong> Focused on opening blocked veins through toe and body points to improve blood circulation and support natural energy recovery.</p>
+        <ul class="benefits">
+          <li>Melegakan lenguh badan, sakit pinggang & ketegangan otot</li>
+          <li>Helps reduce numbness in feet and hands</li>
+          <li>Supports better sleep quality and a lighter body feeling</li>
+          <li>Suitable for locals & tourists in Langkawi</li>
+        </ul>
+        <div class="price-box">
+          <strong>Quick Session (10 minutes):</strong> $2 (RM10) - for walk-in guests<br>
+          <strong>Full Session (30 / 60 / 90 minutes):</strong> Contact WhatsApp for schedule & current rates.
+        </div>
+        <a class="btn btn-wa" href="https://wa.me/60174847353?text=Hello%20Dato%27%20Keramat%2C%20I%20want%20to%20book%20a%20Miracle%20Aura%20session%20in%20Langkawi" target="_blank" rel="noopener">Check Slots on WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- 3. PENTAS SUNDA & LANGKASUKA (KISAH) -->
+    <section id="kisah">
+      <h2 class="section-title">Sunda Stage — Benua Yang Tenggelam</h2>
+      <p class="section-sub">Hujan Adalah Saksi · Tengkujuh · Jalur Sendiri · Daulat</p>
+      <p>Peninsula, Sumatra, Java, and Borneo were once connected, covering over 3.2 million sq km. Around 14,600 years ago, sea levels rose sharply by 16 metres in 300 years - and 8,000 years ago most of it sank.</p>
+      <p style="margin-top: 12px;"><strong>Orang lari naik ke bukit. Bukit itu Gunung Jerai. Kaki bukit itu Titi Gajah. Titi Gajah itu Langkasuka.</strong></p>
+      <blockquote class="story-quote">"Heritage is not just an old story - it lives through healing hands."</blockquote>
+      <div class="poster-wrap">
+        <img src="poster-pentas-sunda.jpg" alt="Poster Sunda Stage" onerror="this.style.display='none'">
+      </div>
+    </section>
+
+    <!-- 4. BIOGRAFI & LAMBANG -->
+    <section id="biografi">
+      <h2 class="section-title">Biography & Lambang</h2>
+      <p class="section-sub">Identity, principles, and symbols of the struggle.</p>
+      <div class="grid-2">
+        <div class="mini-card">
+          <h3>Maklumat Peribadi</h3>
+          <ul>
+            <li><strong>Nama:</strong> Ahmad Safuan Azrizal Bin Shamsudin</li>
+            <li><strong>Gelaran:</strong> Dato' Keramat — Pengawal Gerbang</li>
+            <li><strong>Lahir:</strong> 15 Disember 1980 / 8 Safar 1401H</li>
+            <li><strong>Location:</strong> Semenanjung Tanah Melayu termasuk Sabah dan Sarawak</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3>Lambang & Prinsip</h3>
+          <ul>
+            <li>Bunga Langkasuka & Satu Bulu Cenderawasih Lentur</li>
+            <li>Panji Kalimah Tauhid</li>
+            <li>Keris Hitam Bersepuh Emas</li>
+            <li>Gajah Putih & Topeng Hitam Emas</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TESTIMONI & MEDIA -->
+    <section id="media">
+      <h2 class="section-title">Testimonials & Karya</h2>
+      <p class="section-sub">Client experiences and official script collection.</p>
+      <div class="quote-card">
+        "After the toe massage session, my body felt lighter and I slept better at night."
+        <span>— Regular Client, Langkawi (replace with real testimonial)</span>
+      </div>
+      <div class="card">
+        <h3 style="color: var(--gold-soft); margin-bottom: 6px;">Skrip Video — 90 Saat & 3 Minit</h3>
+        <p style="color: var(--muted); font-size: 0.93rem; margin-bottom: 14px;">The official script includes <em>Scene 1: Awan</em>, <em>Scene 2: Awang Hitam</em>, and <em>Scene 3: Panji</em> - now moved to a dedicated page to keep the homepage clean.</p>
+        <a class="btn btn-outline" href="skrip.html">Baca Skrip Penuh</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 6. FOOTER -->
+  <footer>
+    <div class="container">
+      <p><strong>Location:</strong> Semenanjung Tanah Melayu termasuk Sabah dan Sarawak · <strong>Opening Hours:</strong> Mengikut temujanji WhatsApp</p>
+      <div class="links">
+        <a href="https://wa.me/60174847353" target="_blank" rel="noopener">WhatsApp: 017-4847353</a>
+        <a href="mailto:lailawanahar1980@gmail.com">lailawanahar1980@gmail.com</a>
+        <a href="skrip.html">Skrip Video</a>
+      </div>
+      <p class="dua">Wa salla Allahu ala Sayyidina Muhammad, wa ala alihi wa sahbihi wa sallam. Walhamdulillahi Rabbil Alamin.</p>
+      <p style="margin-top: 10px;">© 2026 Dato' Keramat — Langkasuka</p>
+    </div>
+  </footer>
+
+
+<!-- PROJEK 2 - Price + Booking - Miracle Aura -->
+<section class="container" style="padding:40px 20px">
+<h2 class="section-title">Treatment Prices - Miracle Aura</h2>
+<div style="display:grid;gap:12px">
+<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Urut Langkasuka</b><br><span style="color:var(--muted)">Urut tradisional warisan - 60 minit</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
+<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Finger Massage / Refleksologi</b><br><span style="color:var(--muted)">Titik saraf tangan & kaki</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
+<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px"><b>Rawatan Aura / Mandi Bunga</b><br><span style="color:var(--muted)">Pembersihan aura & semangat</span><br><b style="color:var(--gold)">RM ___ - Tuan isi harga</b></div>
+</div>
+<h2 class="section-title" style="margin-top:36px">Booking - Miracle Aura</h2>
+<form onsubmit="return hantarWA(event)" style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;display:grid;gap:12px">
+<input id="bk-nama" placeholder="Your name" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
+<input id="bk-tel" placeholder="Phone number" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
+<input id="bk-tarikh" type="date" required style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff">
+<select id="bk-rawatan" style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0c0c0e;color:#fff"><option>Langkasuka Massage - $17/hour</option><option>Finger Massage - $7</option><option>Aura / Flower Bath - $17</option></select>
+<button style="padding:14px;border:0;border-radius:10px;background:var(--gold);color:#000;font-weight:700;font-size:1rem">Send Booking via WhatsApp</button>
+</form>
+</section>
+<script>
+function hantarWA(e){e.preventDefault();var n=document.getElementById('bk-nama').value;var t=document.getElementById('bk-tel').value;var d=document.getElementById('bk-tarikh').value;var r=document.getElementById('bk-rawatan').value;var m="Hello Miracle Aura - I want to book%0A%0ANama: "+encodeURIComponent(n)+"%0APhone: "+encodeURIComponent(t)+"%0ADate: "+encodeURIComponent(d)+"%0ATreatment: "+encodeURIComponent(r);window.open("https://wa.me/60174847353?text="+m,"_blank");return false;}
+</script>
+
+
+<div id="awang-ai" style="position:fixed;right:16px;bottom:16px;z-index:9999;font-family:system-ui">
+<button onclick="document.getElementById('ai-box').style.display=document.getElementById('ai-box').style.display=='block'?'none':'block'" style="background:#0b3d2e;color:#ffd700;border:2px solid #d4af37;border-radius:999px;padding:14px 18px;font-weight:700;cursor:pointer">🤖 AWANG HITAM AI</button>
+<div id="ai-box" style="display:none;width:320px;max-width:90vw;background:#07120e;color:#f5eeda;border:1px solid #d4af37;border-radius:16px;padding:14px;margin-bottom:10px">
+<b style="color:#d4af37">AWANG HITAM AI</b>
+<p style="font-size:14px">Assalamualaikum. Ana jaga Miracle Aura. Tanya harga, lokasi, atau booking.</p>
+<div id="ai-chat" style="height:180px;overflow:auto;background:#0b1f18;border-radius:10px;padding:10px;font-size:14px"></div>
+<input id="ai-in" placeholder="Tulis soalan... contoh: harga tioman" style="width:100%;padding:10px;margin-top:8px;border-radius:8px;border:1px solid #d4af37;background:#fff;color:#000" onkeydown="if(event.key=='Enter')aiSend()">
+<button onclick="aiSend()" style="width:100%;margin-top:8px;background:#25D366;color:#fff;border:0;padding:11px;border-radius:8px;font-weight:700">Hantar</button>
+</div></div>
+<script>
+function aiReply(q){q=q.toLowerCase();
+if(q.includes('tioman')||q.includes('lokasi')||q.includes('mana'))return 'STATUS SEMASA: Pulau Tioman & Kawasan Berhampiran. Depan Masjid Jamek Mukim Pulau Tioman. Miracle Aura RM80/jam. Detail: tioman.html';
+if(q.includes('harga')||q.includes('rm')||q.includes('berapa'))return 'Pulau Tioman: RM80/jam. Lain tempat: Langkasuka Massage $17/hour, Flower Bath $17, Finger Massage $7, Cupping $1.10/point.';
+if(q.includes('booking')||q.includes('book')||q.includes('tempah'))return 'Booking WhatsApp Admin: 017-484 7353. Tekan sini: https://wa.me/60174847353';
+if(q.includes('bekam')||q.includes('cupping'))return 'Bekam / Cupping $1.10/point. Di Tioman ikut pakej RM80/jam, tanya Admin untuk detail.';
+if(q.includes('bunga')||q.includes('flower')||q.includes('aura'))return 'Mandi Bunga / Flower Bath $17. Miracle Aura untuk naikkan aura & buang bisa.';
+if(q.includes('sabah')||q.includes('sarawak')||q.includes('semenanjung'))return 'Perkhidmatan merangkumi Semenanjung Tanah Melayu termasuk Sabah dan Sarawak. Sekarang ana di Pulau Tioman.';
+if(q.includes('assalam')||q.includes('hai')||q.includes('hello'))return 'Waalaikumussalam. Hujan Adalah Saksi. Nak tanya harga, lokasi Tioman, atau booking?';
+return 'Ana belum faham soalan tu. Terus WhatsApp Dato Keramat: https://wa.me/60174847353 - Admin jawab sendiri.'}
+function aiSend(){let i=document.getElementById('ai-in'),c=document.getElementById('ai-chat');if(!i.value)return;c.innerHTML+='<p><b>Anda:</b> '+i.value+'</p><p><b style="color:#d4af37">AWANG HITAM:</b> '+aiReply(i.value)+'</p>';i.value='';c.scrollTop=c.scrollHeight}
+</script>
+
+</body>
+</html>
