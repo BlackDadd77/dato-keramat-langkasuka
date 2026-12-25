@@ -6,15 +6,16 @@
   <title>Indeks Rujukan Al-Quran &amp; Hadis Sahih — Siri Akidah &amp; Peradaban</title>
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; line-height: 1.6; }
-    .wrap { max-width: 960px; margin: 0 auto; background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 24px; }
+    .wrap { max-width: 1040px; margin: 0 auto; background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 24px; }
     .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
     .nav a { padding: 7px 13px; border-radius: 8px; text-decoration: none; font-weight: 600; background: #0f766e; color: #fff; }
     .nav a.alt { background: #e2e8f0; color: #0f172a; }
     .notice { background: #fffbeb; border: 1px solid #f59e0b; border-radius: 8px; padding: 12px 14px; font-size: 0.92rem; margin-bottom: 18px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
-    th, td { border: 1px solid #cbd5e1; padding: 9px 10px; text-align: left; vertical-align: top; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 9px; text-align: left; vertical-align: top; }
     th { background: #e2e8f0; }
     .jawi { font-family: "Noto Naskh Arabic", "Tahoma", serif; direction: rtl; text-align: right; }
+    .muted { color: #64748b; font-style: italic; }
   </style>
 </head>
 <body>
@@ -27,16 +28,17 @@
     </div>
     <h1>Indeks Rujukan Al-Quran &amp; Hadis Sahih (Bab 1–7)</h1>
     <div class="notice">
-      <strong>Disiplin Semakan:</strong> Ayat al-Quran disenaraikan mengikut <em>Surah:Ayat</em> untuk semakan mushaf rasmi. Bagi hadis, rujukan kitab induk (<em>Bukhari, Muslim, Sunan</em>) wajib disemak matan &amp; nombor bab/hadis dalam kitab muktabar sebelum dijadikan hujah syarie.
+      <strong>Disiplin Takhrij:</strong> Setiap entri hadis menyertakan medan <em>kitab</em>, <em>no_hadis</em>, <em>darjah</em>, dan <em>catatan_takhrij</em>. Nilai kosong menandakan semakan nombor/matan pada kitab induk belum dikunci.
     </div>
     <table id="ref-table">
       <thead>
         <tr>
           <th>Bab</th>
-          <th>Topik</th>
-          <th>Jawi</th>
-          <th>Ayat Al-Quran</th>
-          <th>Tema Hadis &amp; Kitab Rujukan</th>
+          <th>Topik / Jawi</th>
+          <th>Al-Quran</th>
+          <th>Tema &amp; Koleksi</th>
+          <th>Kitab / No. Hadis</th>
+          <th>Darjah &amp; Takhrij</th>
         </tr>
       </thead>
       <tbody></tbody>
@@ -48,21 +50,30 @@
       .then((data) => {
         const tbody = document.querySelector("#ref-table tbody");
         (data.chapters || []).forEach((ch) => {
-          const tr = document.createElement("tr");
           const qLinks = (ch.quran || []).map((ref) => {
-            const [s] = ref.split(":");
-            const surah = s.split("-")[0];
+            const surah = ref.split(":")[0].split("-")[0];
             return `<a href="https://quran.com/${surah}" target="_blank" rel="noopener">${ref}</a>`;
           }).join(", ");
-          const hText = (ch.hadith_refs || []).map((h) =>
-            `${h.theme} <em>(${(h.collections || []).join(", ")})</em>`
-          ).join("; ");
+          const refs = ch.hadith_refs || [];
+          const hCell = refs.map((h) => `${h.theme}<br><small>${(h.collections || []).join(", ")}</small>`).join("<hr>");
+          const kCell = refs.map((h) => {
+            const kitab = h.kitab || '<span class="muted">belum diisi</span>';
+            const no = h.no_hadis || '<span class="muted">belum diisi</span>';
+            return `${kitab}<br>No: ${no}`;
+          }).join("<hr>");
+          const dCell = refs.map((h) => {
+            const darjah = h.darjah || "tidak_dinyatakan";
+            const note = h.catatan_takhrij || "";
+            return `<strong>${darjah}</strong><br><small>${note}</small>`;
+          }).join("<hr>");
+          const tr = document.createElement("tr");
           tr.innerHTML = `
             <td>${ch.bab}</td>
-            <td><strong>${ch.topic}</strong></td>
-            <td class="jawi">${ch.jawi || ""}</td>
+            <td><strong>${ch.topic}</strong><div class="jawi">${ch.jawi || ""}</div></td>
             <td>${qLinks}</td>
-            <td>${hText}</td>
+            <td>${hCell}</td>
+            <td>${kCell}</td>
+            <td>${dCell}</td>
           `;
           tbody.appendChild(tr);
         });
