@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "series": "Siri Akidah & Peradaban (Bab 1-7)",
+    "repo": "BlackDadd77/dato-keramat-langkasuka",
+    "schema_version": "2.0-takhrij",
+    "policy": "Pisahkan ayat al-Quran, hadis (wajib isikan kitab, no_hadis, darjah & catatan_takhrij selepas semakan mushaf/kitab asal), dan naratif budaya/sejarah."
+  },
+  "chapters": [
+    {
+      "bab": 1,
+      "topic": "Thaghut",
+      "jawi": "طاغوت",
+      "quran": ["2:256", "4:51", "4:60", "5:60", "16:36", "39:17"],
+      "hadith_refs": [
+        {
+          "theme": "Larangan berhala, sumpah selain Allah & ketaatan mutlak makhluk",
+          "collections": ["Sahih al-Bukhari", "Sahih Muslim"],
+          "kitab": "",
+          "no_hadis": "",
+          "darjah": "perlu_semak_kitab_rasmi",
+          "catatan_takhrij": "Sahkan bab iman/syirik & matan lengkap dalam kitab induk sebelum kemas kini status.",
+          "status": "verifikasi_nombor_di_kitab"
+        }
+      ]
+    },
+    {
+      "bab": 2,
+      "topic": "Al-Wala' & Al-Bara'",
+      "jawi": "الولاء والبراء",
+      "quran": ["60:4", "5:55", "2:256", "9:71"],
+      "hadith_refs": [
+        {
+          "theme": "Tali keimanan (cinta dan benci kerana Allah) serta adab keadilan",
+          "collections": ["Sunan Abi Dawud", "Musnad Ahmad"],
+          "kitab": "",
+          "no_hadis": "",
+          "darjah": "perlu_semak_kitab_rasmi",
+          "catatan_takhrij": "Bezakan antara pemisahan akidah daripada syirik dengan muamalah serta hak keadilan.",
+          "status": "verifikasi_nombor_di_kitab"
+        }
+      ]
+    },
+    {
+      "bab": 3,
+      "topic": "Al-Hakimiyyah & Maqasid Syariah",
+      "jawi": "حاكمية دان مقاصد شرعية",
+      "quran": ["5:44-50", "4:58-59", "21:107", "16:90"],
+      "hadith_refs": [
+        {
+          "theme": "Amanah pemerintahan, keadilan penghukuman & larangan kezaliman",
+          "collections": ["Sahih Muslim", "Sunan an-Nasa'i"],
+          "kitab": "",
+          "no_hadis": "",
+          "darjah": "perlu_semak_kitab_rasmi",
+          "catatan_takhrij": "Rujuk bab al-imarah/al-qada' dan semak syarah ulama muktabar.",
+          "status": "verifikasi_nombor_di_kitab"
+        }
+      ]
+    },
+    {
+      "bab": 4,
+      "topic": "Tazkiyah al-Nafs & Hawa Nafsu",
+      "jawi": "تزكية النفس دان هواء نفسو",
+      "quran": ["91:7-10", "45:23", "12:53", "79:40-41"],
+      "hadith_refs": [
+        {
+          "theme": "Muhasabah, ikhlas niat, menjaga lisan & memerangi kesombongan",
+          "collections": ["Sahih al-Bukhari", "Sahih Muslim"],
+          "kitab": "",
+          "no_hadis": "",
+          "darjah": "perlu_semak_kitab_rasmi",
+          "catatan_takhrij": "Sahkan riwayat bab bad' al-wahy/riqaq mengikut cetakan muktabar.",
+          "status": "verifikasi_nombor_di_kitab"
+        }
+      ]
+    },
+    {
+      "bab": 5,
+      "topic": "Fitnah Zaman & Epistemologi",
+      "jawi": "فتنة زمان دان ايڤيستيمولوݢي",
+      "quran": ["49:6", "17:36", "24:11-16", "2:159"],
+      "hadith_refs": [
+        {
+          "theme": "Bahaya berdusta/menyebar setiap yang didengar & adab tabayyun",
+          "collections": ["Sahih Muslim (Muqaddimah)", "Sunan Abi Dawud"],
+          "kitab": "",
+          "no_hadis": "",
+          "darjah": "perlu_semak_kitab_rasmi",
+          "catatan_takhrij": "Semak bab isnad & larangan menyampaikan berita tanpa semakan.",
+          "status": "verifikasi_nombor_di_kitab"
+        }
+      ]
+    },
+    {
+      "bab": 6,
+      "topic": "Ribat & Thabat",
+      "jawi": "رباط دان ثبات",
+      "quran": ["3:200", "14:27", "8:45-46", "46:13"],
+      "hadith_refs": [
+        {
+          "theme": "Keutamaan murabatah/berkawal, istiqamah & keteguhan komuniti",
+          "collections": ["Sahih Muslim", "Jami' at-Tirmidhi"],
+          "kitab": "",
+          "no_hadis": "",
+          "darjah": "perlu_semak_kitab_rasmi",
+          "catatan_takhrij": "Asingkan riwayat murabatah yang disahkan daripada riwayat akhir zaman/panji yang memerlukan takhrij berasingan.",
+          "status": "verifikasi_nombor_di_kitab"
+        }
+      ]
+    },
+    {
+      "bab": 7,
+      "topic": "Umran & Amanah Peradaban",
+      "jawi": "عمران دان امانه ڤرادبن",
+      "quran": ["11:61", "28:77", "2:30", "33:72"],
+      "hadith_refs": [
+        {
+          "theme": "Amanah kepemimpinan, kejujuran muamalah & memakmurkan bumi",
+          "collections": ["Sahih al-Bukhari", "Sahih Muslim"],
+          "kitab": "",
+          "no_hadis": "",
+          "darjah": "perlu_semak_kitab_rasmi",
+          "catatan_takhrij": "Sahkan bab al-buyu' / al-ahkam serta adab hisbah.",
+          "status": "verifikasi_nombor_di_kitab"
+        }
+      ]
+    }
+  ]
+}
