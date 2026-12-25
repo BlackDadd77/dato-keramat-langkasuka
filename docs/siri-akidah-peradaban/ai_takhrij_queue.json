@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:56:47",
+  "generated_at": "2026-12-26T01:57:53",
   "mode": "export-md",
   "source": "rujukan_quran_hadis.json",
   "guardrail": "no_auto_sahih_lock",
@@ -200,8 +200,8 @@
       ],
       "current_kitab": "Sahih al-Bukhari",
       "current_no_hadis": "6496",
-      "current_darjah": "Sahih",
-      "current_status": "verifikasi_nombor_di_kitab",
+      "current_darjah": "sahih",
+      "current_status": "disahkan_kitab_rasmi",
       "missing_fields": [],
       "ai_suggested_status": "menunggu_verifikasi_manusia",
       "search_hints": [
