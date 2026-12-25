@@ -1,8 +1,8 @@
-AUDIT RUJUKAN QURAN & HADIS — 2026-12-26T01:23:50
+AUDIT RUJUKAN QURAN & HADIS — 2026-12-26T01:25:52
 Skema: 2.0-takhrij
 Jumlah bab disemak: 7
 ------------------------------------------------------------------------
-Bab 1 (Thaghut): Quran=6 | Hadis=1 | Status=verifikasi_nombor_di_kitab
+Bab 1 (Thaghut): Quran=6 | Hadis=1 | Status=disahkan_kitab_rasmi
 Bab 2 (Al-Wala' & Al-Bara'): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
 Bab 3 (Al-Hakimiyyah & Maqasid Syariah): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
 Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu): Quran=4 | Hadis=1 | Status=verifikasi_nombor_di_kitab
@@ -12,8 +12,7 @@ Bab 7 (Umran & Amanah Peradaban): Quran=4 | Hadis=1 | Status=verifikasi_nombor_d
 ------------------------------------------------------------------------
 Entri kosong/belum lengkap (kitab, no_hadis, darjah): 0
 (tiada - semua entri sudah ada kitab, no_hadis, darjah)
-Status belum disahkan_kitab_rasmi: 7
-[PENDING] Bab 1 (Thaghut) #1: status=verifikasi_nombor_di_kitab -> Sunan Abi Dawud no 3251 (Sahih)
+Status belum disahkan_kitab_rasmi: 6
 [PENDING] Bab 2 (Al-Wala' & Al-Bara') #1: status=verifikasi_nombor_di_kitab -> Sunan Abi Dawud no 4681 (Hasan)
 [PENDING] Bab 3 (Al-Hakimiyyah & Maqasid Syariah) #1: status=verifikasi_nombor_di_kitab -> Sahih al-Bukhari no 893 (Sahih)
 [PENDING] Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu) #1: status=verifikasi_nombor_di_kitab -> Sahih al-Bukhari no 1 (Sahih)
