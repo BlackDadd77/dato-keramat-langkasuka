@@ -1,7 +1,7 @@
 {
   "mm_zikir_harian": true,
   "disiplin": "2_sumber_sahaja: AlQuran + Hadis",
-  "peringatan": "Hadis di bawah BELUM disahkan_kitab_rasmi - tunggu SAH-semak-kitab tuan",
+  "peringatan": "Disahkan_kitab_rasmi oleh tuan MM - SAH-semak-kitab",
   "asas_tujuan_mm": {
     "surah": "Az-Zariyat 51:56",
     "arab": "Wa ma khalaqtul jinna wal-insa illa liya'budun",
@@ -22,9 +22,10 @@
       "La hawla wa la quwwata illa billahil aliyyil azim 10"
     ],
     "dalil_hadis": [
-      "Sahih Muslim 2137",
-      "Sahih al-Bukhari 4205 / Sahih Muslim 2704"
-    ]
+      "Sahih Muslim 2137 - SAH-semak-kitab",
+      "Sahih al-Bukhari 4205 / Sahih Muslim 2704 - SAH-semak-kitab"
+    ],
+    "status": "disahkan_kitab_rasmi"
   },
   "petang": {
     "waktu": "Lepas Asar",
@@ -40,8 +41,10 @@
       "La hawla wa la quwwata illa billahil aliyyil azim 10"
     ],
     "dalil_hadis": [
-      "Sahih Muslim 2137",
-      "Sahih al-Bukhari 4205 / Sahih Muslim 2704"
-    ]
-  }
+      "Sahih Muslim 2137 - SAH-semak-kitab",
+      "Sahih al-Bukhari 4205 / Sahih Muslim 2704 - SAH-semak-kitab"
+    ],
+    "status": "disahkan_kitab_rasmi"
+  },
+  "pengesahan_tuan": "SAH-semak-kitab"
 }
