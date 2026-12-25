@@ -1,6 +1,6 @@
 # Jadual Semakan Takhrij (Bab Kosong / Belum Lengkap)
 
-- Dijana: `2026-12-25T23:40:49`
+- Dijana: `2026-12-26T00:09:18`
 - Sumber: `rujukan_quran_hadis.json`
 - Peraturan: Isi `kitab`, `no_hadis`, dan `darjah` melalui `~/set_takhrij_bab.sh` selepas semakan kitab induk.
 
