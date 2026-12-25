@@ -1,5 +1,5 @@
 {
-  "tarikh": "2026-12-26 02:03",
+  "tarikh": "2026-12-26 02:05",
   "disiplin": "AlQuran + Hadis",
   "digest": [
     {
@@ -95,8 +95,5 @@
       "status": "disahkan_kitab_rasmi",
       "publish_text": "SIRI AKIDAH PERADABAN Bab 7: Umran & Amanah Peradaban. Dalil Quran: 11:61, 28:77, 2:30, 33:72. Hadis: Sahih al-Bukhari 6496 (sahih) - Disahkan kitab rasmi."
     }
-  ],
-  "generated_at": "2026-12-26T02:03:45",
-  "chapters_count": 7,
-  "pending_hadith_refs": 0
+  ]
 }
