@@ -1,0 +1,19 @@
+AUDIT RUJUKAN QURAN & HADIS — 2026-12-25T23:32:17
+Jumlah bab disemak: 7
+------------------------------------------------------------
+Bab 1 (Thaghut): Quran=6 rujukan | Status Hadis=verifikasi_nombor_di_kitab
+Bab 2 (Al-Wala' & Al-Bara'): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
+Bab 3 (Al-Hakimiyyah & Maqasid Syariah): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
+Bab 4 (Tazkiyah al-Nafs & Hawa Nafsu): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
+Bab 5 (Fitnah Zaman & Epistemologi): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
+Bab 6 (Ribat & Thabat): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
+Bab 7 (Umran & Amanah Peradaban): Quran=4 rujukan | Status Hadis=verifikasi_nombor_di_kitab
+------------------------------------------------------------
+Menunggu takhrij/semakan nombor kitab rasmi: 7 item
+  [PENDING] Bab 1 - Thaghut: Larangan berhala, sumpah selain Allah & ketaatan mutlak makhluk -> Sahih al-Bukhari, Sahih Muslim
+  [PENDING] Bab 2 - Al-Wala' & Al-Bara': Tali keimanan (cinta dan benci kerana Allah) serta adab keadilan -> Sunan Abi Dawud, Musnad Ahmad
+  [PENDING] Bab 3 - Al-Hakimiyyah & Maqasid Syariah: Amanah pemerintahan, keadilan penghukuman & larangan kezaliman -> Sahih Muslim, Sunan an-Nasa'i
+  [PENDING] Bab 4 - Tazkiyah al-Nafs & Hawa Nafsu: Muhasabah, ikhlas niat, menjaga lisan & memerangi kesombongan -> Sahih al-Bukhari, Sahih Muslim
+  [PENDING] Bab 5 - Fitnah Zaman & Epistemologi: Bahaya berdusta/menyebar setiap yang didengar & adab tabayyun -> Sahih Muslim (Muqaddimah), Sunan Abi Dawud
+  [PENDING] Bab 6 - Ribat & Thabat: Keutamaan murabatah/berkawal, istiqamah & keteguhan komuniti -> Sahih Muslim, Jami' at-Tirmidhi
+  [PENDING] Bab 7 - Umran & Amanah Peradaban: Amanah kepemimpinan, kejujuran muamalah & memakmurkan bumi -> Sahih al-Bukhari, Sahih Muslim
