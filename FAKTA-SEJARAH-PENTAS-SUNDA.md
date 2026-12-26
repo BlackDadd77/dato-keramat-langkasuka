@@ -74,3 +74,4 @@ DATO' KERAMAT - LANGKASUKA - TITI GAJAH - DAULAT
 - Ayat saya jaga sisa Pentas Sunda ialah
   identiti dan prinsip projek, bukan dakwaan
   pewaris takhta. Lihat PEWARIS-SAH.md.
+
