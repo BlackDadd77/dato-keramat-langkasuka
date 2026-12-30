@@ -1,0 +1,22 @@
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zikir Al-Quran — Suara MM</title>
+<style>body{margin:0;background:#050505;color:#f5e6b8;font-family:system-ui,sans-serif;text-align:center;padding:24px}h1{color:#d4af37}.sub{letter-spacing:2px;font-size:12px;color:#aaa}.ayat{font-size:clamp(26px,6vw,44px);line-height:2.1;direction:rtl;margin:28px auto;max-width:900px}button{background:#d4af37;border:0;padding:14px 20px;margin:6px;border-radius:999px;font-weight:700;cursor:pointer}.suara{display:block;width:min(520px,92%);margin:8px auto;background:#151515;color:#f5e6b8;border:1px solid #d4af37}.aktif{background:#d4af37;color:#000}small{color:#bbb;line-height:1.8}</style></head>
+<body><h1>Zikir Al-Quran — Suara MM</h1><div class="sub">AWAN &amp; AWANG HITAM IS TENGKUJUH</div>
+<div class="ayat">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ<br>فَسُبْحَانَ اللَّهِ حِينَ تُمْسُونَ وَحِينَ تُصْبِحُونَ. وَلَهُ الْحَمْدُ فِي السَّمَاوَاتِ وَالْأَرْضِ وَعَشِيًّا وَحِينَ تُظْهِرُونَ<br>فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ<br>وَقُلِ الْحَمْدُ لِلَّهِ الَّذِي لَمْ يَتَّخِذْ وَلَدًا وَلَمْ يَكُنْ لَهُ شَرِيكٌ فِي الْمُلْكِ وَلَمْ يَكُنْ لَهُ وَلِيٌّ مِنَ الذُّلِّ وَكَبِّرْهُ تَكْبِيرًا<br>مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ<br>وَهُوَ الْعَلِيُّ الْعَظِيمُ</div>
+<p id="status">Pilih suara atau tekan Main Random</p>
+<button onclick="mainRandom()">▶ Main Random</button><button onclick="jeda()">⏯ Jeda / Sambung</button><button onclick="mainRandom()">⏭ Suara Seterusnya</button>
+<div id="senarai"></div>
+<p><small>Sumber: Al-Fatihah 1:1 • Ar-Rum 30:17-18 • Muhammad 47:19 • Al-Isra' 17:111 • Al-Kahf 18:39 • Al-Baqarah 2:255<br>
+Nota: Gabungan al-Baqiyat as-Salihat dari hadis; halaman ini hanya membaca lafaz yang terdapat dalam Al-Quran.<br>
+Kunci MM: 6 suara random • rate -18% • MP3 192kbps 44100Hz • loudnorm -16 LUFS • loop tanpa henti</small></p>
+<audio id="audio"></audio>
+<script>
+const suara=[["01 ar-SA Hamed","ujian_suara_mm/01_arSA_Hamed_penuh.mp3"],["02 ar-SA Zariyah","ujian_suara_mm/02_arSA_Zariyah_penuh.mp3"],["03 ar-EG Shakir","ujian_suara_mm/03_arEG_Shakir_penuh.mp3"],["04 ar-EG Salma","ujian_suara_mm/04_arEG_Salma_penuh.mp3"],["05 ar-AE Hamdan","ujian_suara_mm/05_arAE_Hamdan_penuh.mp3"],["06 ar-AE Fatima","ujian_suara_mm/06_arAE_Fatima_penuh.mp3"]];
+let semasa=-1;const audio=document.getElementById('audio'),statusEl=document.getElementById('status'),senarai=document.getElementById('senarai');
+suara.forEach((s,i)=>{const b=document.createElement('button');b.className='suara';b.textContent=s[0];b.onclick=()=>main(i);senarai.appendChild(b)});
+function main(i){semasa=i;audio.src=suara[i][1];audio.play();statusEl.textContent='Sedang main: '+suara[i][0];document.querySelectorAll('.suara').forEach((b,j)=>b.classList.toggle('aktif',j===i))}
+function mainRandom(){let i;do{i=Math.floor(Math.random()*suara.length)}while(i===semasa);main(i)}
+function jeda(){if(!audio.src){mainRandom();return}audio.paused?audio.play():audio.pause()}
+audio.onended=mainRandom;
+audio.onerror=()=>{statusEl.textContent='Fail audio tidak dijumpai dalam folder ujian_suara_mm'};
+</script></body></html>
