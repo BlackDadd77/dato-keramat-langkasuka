@@ -14,6 +14,12 @@
 - BOOKING-ASIA.md → Tempahan Asia
 - HACKATHON.md → Hackathon
 
+## 📖 Nota Sejarah
+- NOTA-SEJARAH-RINGKAS.md
+
+## 🎬 Aset Video
+- SENARAI-ASET-VIDEO.md
+
 ## 🎬 Skrip Video
 - SKRIP-VIDEO-3-MINIT.md
 - SKRIP-VIDEO-90-SAAT.md
