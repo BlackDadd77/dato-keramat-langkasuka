@@ -1,0 +1,5 @@
+file 'audio/01_MM_Pembuka.mp3'
+file 'audio/02_TuanSyed.mp3'
+file 'audio/03_ProfSolehah.mp3'
+file 'audio/04_ProfSolehah_Hujah.mp3'
+file 'audio/05_MM_Penutup.mp3'
