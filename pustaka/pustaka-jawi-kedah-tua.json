@@ -244,5 +244,629 @@
     "jawi": "التاريخ سلسلة نݢري قدح",
     "kategori": "Kitab",
     "gate": "TRADISI"
+  },
+  {
+    "rumi": "Merbok",
+    "jawi": "مربوق",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kuala Muda",
+    "jawi": "كوالا مودا",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sungai Petani",
+    "jawi": "سوڠاي ڤتاني",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sungai Sala",
+    "jawi": "سوڠاي سالا",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sungai Bujang",
+    "jawi": "سوڠاي بوجڠ",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kota Sarang Semut",
+    "jawi": "كوتا سارڠ سموت",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Bukit Mertajam",
+    "jawi": "بوكيت مرتاجم",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Jeniang",
+    "jawi": "جنيڠ",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Yan",
+    "jawi": "ين",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Tanjung Dawai",
+    "jawi": "تنجوڠ داواي",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kuala Kedah",
+    "jawi": "كوالا قدح",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Alor Setar",
+    "jawi": "الور ستر",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Jitra",
+    "jawi": "جيترا",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Changlun",
+    "jawi": "چڠلون",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Baling",
+    "jawi": "باليڠ",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kulim",
+    "jawi": "كوليم",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Langkawi",
+    "jawi": "لڠكاوي",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pattani",
+    "jawi": "ڤتاني",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Yarang",
+    "jawi": "يارڠ",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Beruas",
+    "jawi": "برواس",
+    "kategori": "Tempat",
+    "gate": "SEPARA LEGENDA"
+  },
+  {
+    "rumi": "Palembang",
+    "jawi": "ڤليمبڠ",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Trowulan",
+    "jawi": "تروولن",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Melaka",
+    "jawi": "ملاك",
+    "kategori": "Tempat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Selat Melaka",
+    "jawi": "سلت ملاك",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Lautan Hindi",
+    "jawi": "لاوتن هيندي",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Laut China Selatan",
+    "jawi": "لاءوت چينا سلاتن",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Gunung",
+    "jawi": "ڬونوڠ",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Bukit",
+    "jawi": "بوكيت",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Lembah",
+    "jawi": "لمبه",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sungai",
+    "jawi": "سوڠاي",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pantai",
+    "jawi": "ڤنتاي",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pulau",
+    "jawi": "ڤولاو",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Hutan",
+    "jawi": "هوتن",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Batu",
+    "jawi": "باتو",
+    "kategori": "Alam",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Tanah liat",
+    "jawi": "تانه ليت",
+    "kategori": "Bahan",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Bata",
+    "jawi": "باتا",
+    "kategori": "Bahan",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Laterit",
+    "jawi": "لاتريت",
+    "kategori": "Bahan",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Granit",
+    "jawi": "ݢرانيت",
+    "kategori": "Bahan",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Arang",
+    "jawi": "ارڠ",
+    "kategori": "Bahan",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Bijih besi",
+    "jawi": "بيجيه بسي",
+    "kategori": "Bahan",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sanga besi",
+    "jawi": "ساڠا بسي",
+    "kategori": "Bahan",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Tungku",
+    "jawi": "توڠكو",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Relau",
+    "jawi": "رلاو",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Penempaan",
+    "jawi": "ڤنمڤاءن",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pedang",
+    "jawi": "ڤدڠ",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Keris",
+    "jawi": "كريس",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Emas",
+    "jawi": "امس",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Perak",
+    "jawi": "ڤراق",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Tembaga",
+    "jawi": "تمباݢ",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Gangsa",
+    "jawi": "ݢڠسا",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kaca",
+    "jawi": "كاچ",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Porselin",
+    "jawi": "ڤورسلين",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Tembikar",
+    "jawi": "تمبيكر",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Gading",
+    "jawi": "ݢاديڠ",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kapur barus",
+    "jawi": "كاڤور باروس",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Cendana",
+    "jawi": "چندانا",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Lada hitam",
+    "jawi": "لادا هيتم",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Beras",
+    "jawi": "برس",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Garam",
+    "jawi": "ݢارم",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kain",
+    "jawi": "كاءين",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sutera",
+    "jawi": "سوترا",
+    "kategori": "Dagang",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Perahu",
+    "jawi": "ڤراهو",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Jong",
+    "jawi": "جوڠ",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Layar",
+    "jawi": "لاير",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sauh",
+    "jawi": "ساوه",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Dayung",
+    "jawi": "دايوڠ",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Nakhoda",
+    "jawi": "ناخودا",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Anak kapal",
+    "jawi": "انق كاڤل",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pengkalan",
+    "jawi": "ڤڠكالن",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Gudang",
+    "jawi": "ݢودڠ",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pasar",
+    "jawi": "ڤاسر",
+    "kategori": "Kapal",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Raja",
+    "jawi": "راج",
+    "kategori": "Tokoh",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Maharaja",
+    "jawi": "مهراج",
+    "kategori": "Tokoh",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sultan",
+    "jawi": "سلطان",
+    "kategori": "Tokoh",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Permaisuri",
+    "jawi": "ڤرمايسوري",
+    "kategori": "Tokoh",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pembesar",
+    "jawi": "ڤمبسر",
+    "kategori": "Tokoh",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Utusan",
+    "jawi": "اوتوسن",
+    "kategori": "Tokoh",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sami",
+    "jawi": "سامي",
+    "kategori": "Agama",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pendeta",
+    "jawi": "ڤنديتا",
+    "kategori": "Agama",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Ulama",
+    "jawi": "علماء",
+    "kategori": "Agama",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Masjid",
+    "jawi": "مسجد",
+    "kategori": "Agama",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Surau",
+    "jawi": "سوراو",
+    "kategori": "Agama",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kuil",
+    "jawi": "كويل",
+    "kategori": "Agama",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Arca",
+    "jawi": "ارچا",
+    "kategori": "Agama",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Inskripsi",
+    "jawi": "اينسكريڤسي",
+    "kategori": "Arkeologi",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Prasasti",
+    "jawi": "ڤراستي",
+    "kategori": "Arkeologi",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Tapak arkeologi",
+    "jawi": "تاڤق اركيولوݢي",
+    "kategori": "Arkeologi",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Penggalian",
+    "jawi": "ڤڠݢاليان",
+    "kategori": "Arkeologi",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Artifak",
+    "jawi": "ارتيفق",
+    "kategori": "Arkeologi",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Muzium",
+    "jawi": "موزيوم",
+    "kategori": "Arkeologi",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Warisan",
+    "jawi": "واريثن",
+    "kategori": "Arkeologi",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Sejarah",
+    "jawi": "سجاره",
+    "kategori": "Ilmu",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Pustaka",
+    "jawi": "ڤوستاك",
+    "kategori": "Ilmu",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kamus",
+    "jawi": "قاموس",
+    "kategori": "Ilmu",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Bahasa Jawi",
+    "jawi": "بهاس جاوي",
+    "kategori": "Ilmu",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Bahasa Melayu",
+    "jawi": "بهاس ملايو",
+    "kategori": "Ilmu",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Tulisan",
+    "jawi": "توليسن",
+    "kategori": "Ilmu",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kitab",
+    "jawi": "كتاب",
+    "kategori": "Ilmu",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Hikayat",
+    "jawi": "حكاية",
+    "kategori": "Ilmu",
+    "gate": "TRADISI"
+  },
+  {
+    "rumi": "Salasilah",
+    "jawi": "سلسلة",
+    "kategori": "Ilmu",
+    "gate": "TRADISI"
+  },
+  {
+    "rumi": "Berdagang",
+    "jawi": "برداڬڠ",
+    "kategori": "Ayat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Kapal singgah di Kedah Tua",
+    "jawi": "كاڤل سيڠݢه د قدح توا",
+    "kategori": "Ayat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Besi Sungai Batu dieksport",
+    "jawi": "بسي سوڠاي باتو دايكسڤورت",
+    "kategori": "Ayat",
+    "gate": "SAH"
+  },
+  {
+    "rumi": "Gunung Jerai panduan pelayar",
+    "jawi": "ڬونوڠ جراي ڤندوان ڤلاير",
+    "kategori": "Ayat",
+    "gate": "SAH"
   }
 ]
