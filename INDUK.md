@@ -14,6 +14,15 @@
 - BOOKING-ASIA.md → Tempahan Asia
 - HACKATHON.md → Hackathon
 
+## 📝 Penerangan Projek
+- PENERANGAN-PROJEK.md
+
+## 🎬 Penerangan Video
+- PENERANGAN-VIDEO.md
+
+## 📖 Senarai Semua Dokumen
+- SENARAI-SEMUA-DOKUMEN.md
+
 ## 📖 Nota Sejarah
 - NOTA-SEJARAH-RINGKAS.md
 
